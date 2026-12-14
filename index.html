@@ -5168,8 +5168,186 @@ body{
     linear-gradient(180deg,rgba(111,206,74,.4),rgba(47,143,46,.35)),
     url("./stump.webp") center/cover!important;
 }
+
+/* ===== v37.4: unify secondary screens, SVG icons, calmer stump keys ===== */
+.ic{width:1.18em;height:1.18em;vertical-align:-.24em;flex:none}
+h2 .ic,.step-title .ic{margin-right:2px}
+button .ic{margin-right:4px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:2px}
+.primary,.secondary,.miss-btn,.action-wrong-hit,.team-btn{border-radius:16px!important;font-weight:800}
+input[type=text],input:not([type]),select{
+  font:inherit;font-size:16px;color:#3d2708;background:#fffdf4;
+  border:2.5px solid #c9a86a!important;border-radius:14px!important;
+  padding:11px 12px;box-shadow:inset 0 2px 3px rgba(120,90,40,.08);
+}
+input[type=text]:focus,input:not([type]):focus,select:focus{
+  outline:none;border-color:#2f8f2e!important;box-shadow:0 0 0 4px rgba(111,206,74,.35);
+}
+input::placeholder{color:#b3a284}
+.team-entry{
+  background:linear-gradient(180deg,#fffdf6,#fdf6e3);
+  border:2.5px solid #d9bd8a;border-radius:18px;padding:13px 13px 11px;margin-top:12px;
+  box-shadow:0 3px 0 #e3cf9f,0 10px 20px rgba(120,90,40,.08);
+}
+.team-entry-title{
+  display:inline-block;font-weight:800;color:#fff;background:#57b84a;
+  padding:4px 14px;border-radius:999px;font-size:14px;margin-bottom:9px;
+  box-shadow:0 2px 0 #2f8f2e;text-shadow:0 1px 0 rgba(31,107,42,.5);
+}
+#nameList .team-entry:nth-of-type(2) .team-entry-title{background:#e55d50;box-shadow:0 2px 0 #b23a30}
+#nameList .team-entry:nth-of-type(3) .team-entry-title{background:#4f87cf;box-shadow:0 2px 0 #35639f}
+#nameList .team-entry:nth-of-type(4) .team-entry-title{background:#f5a623;box-shadow:0 2px 0 #c47e0e}
+#nameList .team-entry:nth-of-type(5) .team-entry-title{background:#9b6dd6;box-shadow:0 2px 0 #7550a8}
+.member-label{font-size:12.5px;font-weight:800;color:#8a6a35;letter-spacing:.08em;margin:10px 0 5px}
+.member-remove{
+  width:38px;height:38px;border-radius:50%!important;border:2px solid #e3cf9f!important;
+  background:#fff8e7!important;color:#b23a30!important;font-size:19px;font-weight:800;
+  box-shadow:0 2px 0 #e3cf9f!important;
+}
+.names-picker-btn,.names-registry-btn,.member-order-toggle{
+  background:#eef7e6!important;color:#1f6b2a!important;border:2px solid #a9d69a!important;
+  border-radius:14px!important;font-weight:800;box-shadow:0 3px 0 #cfe8c2!important;
+}
+.member-order-toggle{width:100%;margin-top:9px;padding:9px}
+.order-item,.order-list>*{
+  background:#fffdf6;border:2px solid #e3cf9f;border-radius:14px;padding:9px 11px;margin-top:8px;
+}
+.order-item button,.order-list button{
+  border:2px solid #c9a86a!important;background:#fff8e7!important;color:#7a430c!important;
+  border-radius:10px!important;width:40px;height:40px;font-weight:800;
+}
+.win{
+  background:linear-gradient(180deg,#fff3bf,#ffe9a8)!important;color:#5c3d08!important;
+  border:3px solid #e8b93b;border-radius:20px;padding:18px 14px;
+  box-shadow:0 5px 0 #d9a41f,0 16px 30px rgba(217,164,31,.25);
+}
+.win .ic{width:44px;height:44px;vertical-align:middle}
+.result-title{color:#4a2f10}
+.result-set-time,.elapsed-result{
+  background:#eef7e6;border:2px solid #cfe8c2;border-radius:999px;padding:5px 12px;
+  color:#1f6b2a;font-weight:800;display:inline-flex;align-items:center;gap:4px;
+}
+.cumulative-team,.cumulative-team-card,.session-player{
+  background:#fffdf6;border:2px solid #e9dcba;border-radius:16px;
+}
+.rule-card{
+  background:linear-gradient(180deg,#fffdf6,#fdf8ea)!important;
+  border:2px solid #e9dcba!important;border-radius:16px!important;
+  box-shadow:0 3px 0 #f0e3c2,0 8px 16px rgba(120,90,40,.06);
+}
+.rule-title{display:flex;align-items:center;gap:7px;color:#4a2f10;font-weight:800}
+.rule-title .ic{width:22px;height:22px}
+.miss-dot{display:inline-block;width:17px;height:17px;border-radius:50%;background:#e55d50;border:2px solid #b23a30;vertical-align:-3px;margin:0 2px}
+.saved-game-card{border:2px solid #e9dcba!important;border-radius:16px!important;background:#fffdf6!important}
+.saved-favorite-btn{color:#d9a41f!important}
+.saved-delete-btn,.saved-clear-all{border-radius:12px!important;font-weight:800}
+.personal-home-icon,.names-home-icon,.home-icon{
+  border:2px solid #c9a86a!important;background:#fff8e7!important;color:#7a430c!important;
+  border-radius:14px!important;box-shadow:0 3px 0 #e3cf9f!important;
+}
+.personal-home-icon .ic,.home-icon .ic{width:21px;height:21px}
+#scoreInput .keypad button,.keypad button{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,252,240,.88) 0 34%, rgba(255,248,231,.45) 52%, rgba(255,248,231,0) 74%),
+    url("./stump.webp") center/cover!important;
+  color:#3d2708!important;font-weight:800;
+  text-shadow:0 1px 0 rgba(255,252,240,.9);
+}
+#scoreInput .keypad button:active,.keypad button:active{transform:translateY(3px) scale(.97)}
+.keypad button.score-selected{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,.9) 0 34%, rgba(255,255,255,.4) 52%, rgba(255,255,255,0) 74%),
+    linear-gradient(180deg,rgba(111,206,74,.5),rgba(47,143,46,.45)),
+    url("./stump.webp") center/cover!important;
+  color:#123d1a!important;
+  box-shadow:0 5px 0 #1f6b2a,0 0 0 5px rgba(111,206,74,.55),0 12px 20px rgba(47,143,46,.3)!important;
+}
+.score-actions .miss-btn{
+  background:linear-gradient(180deg,#ff8a7a,#e55d50)!important;color:#fff!important;
+  border:2.5px solid #b23a30!important;box-shadow:0 4px 0 #b23a30,0 10px 18px rgba(229,93,80,.3)!important;
+  text-shadow:0 1px 0 rgba(140,40,30,.5);
+}
+.score-actions .action-wrong-hit{
+  background:linear-gradient(180deg,#fff3bf,#ffe9a8)!important;color:#7a5205!important;
+  border:2.5px solid #e8b93b!important;box-shadow:0 4px 0 #d9a41f,0 10px 18px rgba(217,164,31,.25)!important;
+}
+.score-actions button{min-height:52px}
+.combo-head{display:flex;align-items:center;gap:6px}
+#gameBottomHome{
+  border:2px solid #c9a86a!important;background:#fff8e7!important;color:#7a430c!important;
+  border-radius:14px!important;font-weight:800;box-shadow:0 3px 0 #e3cf9f!important;
+}
+.registered-member-mark{background:#eef7e6!important;color:#1f6b2a!important;border:2px solid #a9d69a!important;border-radius:999px!important;font-weight:800}
+
+/* ===== v37.4b: home audit fixes (hero landscape, icon seams, buttons, badge) ===== */
+.hero{
+  border:3px solid #57b8d8!important;border-radius:26px;
+  box-shadow:0 4px 0 #57b8d8,0 16px 30px rgba(61,163,196,.22),inset 0 1px 0 rgba(255,255,255,.6)!important;
+}
+.hero-scene{padding:24px 14px 16px}
+.hero-pin.p2{width:40px}
+.hero-title{font-family:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif}
+#setup .home-section-icon,.home-section-icon{
+  background:transparent!important;border:none!important;box-shadow:none!important;overflow:visible!important;
+}
+.home-link-section:before{display:none!important}
+.home-chevron{
+  width:42px;height:42px;flex:0 0 42px;border-radius:50%!important;
+  display:flex;align-items:center;justify-content:center;font-size:27px;line-height:1;
+  background:linear-gradient(180deg,#fff8e7,#f3e2b8)!important;border:2.5px solid #c9a86a!important;
+  color:#7a430c!important;box-shadow:0 3px 0 #c9a86a,0 8px 14px rgba(160,106,52,.18)!important;
+}
+.small{color:#6f5f45!important;font-size:13px}
+.home-link-main .small,.home-section-desc{font-size:13.5px;color:#6f5f45!important;line-height:1.5}
+.home-link-title{color:#3d2708;font-size:17px}
+#setup .team-btn,.team-btn{
+  text-align:center!important;padding:17px 44px!important;
+  border-width:2.5px!important;
+  box-shadow:0 3px 0 #7a430c,0 10px 18px rgba(150,84,15,.2),inset 0 0 0 3px rgba(255,248,231,.3),inset 0 2px 0 rgba(255,255,255,.5)!important;
+}
+.team-buttons .team-btn:nth-child(1){background-position:16px center,8px 8px,calc(100% - 8px) 8px,8px calc(100% - 8px),calc(100% - 8px) calc(100% - 8px),0 0,12% 20%}
+.team-buttons .team-btn:nth-child(2){background-position:16px center,8px 8px,calc(100% - 8px) 8px,8px calc(100% - 8px),calc(100% - 8px) calc(100% - 8px),0 0,72% 64%}
+.team-buttons .team-btn:nth-child(3){background-position:16px center,8px 8px,calc(100% - 8px) 8px,8px calc(100% - 8px),calc(100% - 8px) calc(100% - 8px),0 0,38% 84%}
+.team-buttons .team-btn:nth-child(4){background-position:16px center,8px 8px,calc(100% - 8px) 8px,8px calc(100% - 8px),calc(100% - 8px) calc(100% - 8px),0 0,88% 32%}
+#appVersionBadge{
+  position:static!important;margin:22px auto 30px;width:fit-content;
+  background:rgba(255,248,231,.85)!important;color:#8a6a35!important;
+  border:1.5px solid #e3cf9f;opacity:1!important;backdrop-filter:none;
+  font-size:10.5px;padding:4px 12px;
+}
+.wrap{padding-bottom:26px}
+
+/* v37.5 plain-wood keys + flat banner title */
+#scoreInput .keypad button,.keypad button{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,248,231,.5) 0 34%, rgba(255,248,231,.12) 55%, rgba(255,248,231,0) 72%),
+    url("./wood.webp") center/cover!important;
+  border:3px solid #96540f!important;border-radius:50%!important;
+  color:#4a2f10!important;font-size:26px;font-weight:800;
+  text-shadow:0 1px 0 rgba(255,248,231,.8);
+  box-shadow:0 5px 0 #7a430c,0 12px 20px rgba(150,84,15,.26),inset 0 2px 3px rgba(255,255,255,.5),inset 0 -4px 8px rgba(120,64,14,.25)!important;
+}
+.keypad button.score-selected{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,.5) 0 34%, rgba(255,255,255,.12) 55%, rgba(255,255,255,0) 72%),
+    linear-gradient(180deg,rgba(111,206,74,.38),rgba(47,143,46,.34)),
+    url("./wood.webp") center/cover!important;
+  border-color:#1f6b2a!important;color:#123d1a!important;
+  box-shadow:0 5px 0 #1f6b2a,0 0 0 5px rgba(111,206,74,.45),0 12px 20px rgba(47,143,46,.3),inset 0 2px 3px rgba(255,255,255,.5)!important;
+}
+.hero-sign{
+  background:
+    radial-gradient(ellipse 90% 46% at 18% 8%, rgba(214,120,32,.55) 0 46%, transparent 47%),
+    radial-gradient(ellipse 80% 42% at 82% 96%, rgba(214,120,32,.5) 0 46%, transparent 47%),
+    radial-gradient(ellipse 70% 38% at 55% 55%, rgba(246,168,60,.55) 0 46%, transparent 47%),
+    linear-gradient(180deg,#f2994a,#ef8f35);
+  border:none;border-radius:14px;
+  box-shadow:0 4px 0 rgba(185,106,30,.55),0 14px 26px rgba(185,106,30,.22);
+}
+.hero-title{color:#ffffff;text-shadow:0 2px 3px rgba(185,106,30,.35)}
+.hero-title span{color:#ffffff}
 </style>
-  <meta name="theme-color" content="#0b4a38">
+  <meta name="theme-color" content="#3f9e3a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap" rel="stylesheet">
@@ -5308,15 +5486,15 @@ body{
     <ellipse cx="104" cy="30" rx="30" ry="13" fill="#ffffff" opacity=".92"/>
     <ellipse cx="330" cy="30" rx="42" ry="15" fill="#ffffff" opacity=".9"/>
     <ellipse cx="302" cy="38" rx="26" ry="11" fill="#ffffff" opacity=".9"/>
-    <circle cx="356" cy="34" r="15" fill="#ffd93b"/>
-    <path d="M0 210 L0 168 Q100 148 200 162 Q300 176 400 158 L400 210Z" fill="#57b84a"/>
-    <path d="M0 210 L0 186 Q120 172 240 182 Q330 190 400 180 L400 210Z" fill="#3f9e3a"/>
-    <g fill="#1f6b2a"><path d="M18 176 L34 138 L50 176Z"/><path d="M24 156 L34 132 L44 156Z" fill="#2f8f2e"/></g>
-    <g fill="#1f6b2a"><path d="M350 176 L366 138 L382 176Z"/><path d="M356 156 L366 132 L376 156Z" fill="#2f8f2e"/></g>
-    <g fill="#2f8f2e"><path d="M58 188 L68 164 L78 188Z"/><path d="M322 188 L332 164 L342 188Z"/></g>
+    <circle cx="322" cy="27" r="12" fill="#ffd93b"/>
+    <path d="M0 210 L0 150 Q90 128 200 144 Q310 160 400 140 L400 210Z" fill="#57b84a"/>
+    <path d="M0 210 L0 176 Q120 160 240 172 Q330 182 400 170 L400 210Z" fill="#3f9e3a"/>
+    <g fill="#1f6b2a"><path d="M6 186 L30 118 L54 186Z"/><path d="M15 152 L30 112 L45 152Z" fill="#2f8f2e"/></g>
+    <g fill="#1f6b2a"><path d="M346 186 L370 118 L394 186Z"/><path d="M355 152 L370 112 L385 152Z" fill="#2f8f2e"/></g>
+    <g fill="#2f8f2e"><path d="M56 192 L70 156 L84 192Z"/><path d="M316 192 L330 156 L344 192Z"/></g>
   </svg>
   <div class="hero-sign">
-    <div class="hero-pins-row"><svg class="hero-pin p1" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">7</text></svg><svg class="hero-pin p2" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">10</text></svg><svg class="hero-pin p3" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">3</text></svg></div>
+    <div class="hero-pins-row"><svg class="hero-pin p1" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">7</text></svg><svg class="hero-pin p2" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="41" text-anchor="middle" font-size="14" font-weight="800" fill="#8a5a2b">10</text></svg><svg class="hero-pin p3" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">3</text></svg></div>
     <div class="hero-title">MOLKKY<span>SCORE+</span></div>
   </div>
 </div></h1>
@@ -5324,7 +5502,7 @@ body{
     <svg class="hero-leaf leaf-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#bff0c9"/><path d="M10 30C16 22 24 14 32 8" stroke="#7ed491" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
     <svg class="hero-leaf leaf-b" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#ffe3a3"/><path d="M10 30C16 22 24 14 32 8" stroke="#f2c96b" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
   </div>
-  <button id="headerHome" class="home-icon hidden" onclick="goHome()" aria-label="ホーム画面に戻る" title="ホーム">⌂ ホーム</button>
+  <button id="headerHome" class="home-icon hidden" onclick="goHome()" aria-label="ホーム画面に戻る" title="ホーム"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 11 12 3.5 20.5 11v8.5a1 1 0 0 1-1 1h-4.8v-6.2H9.3v6.2H4.5a1 1 0 0 1-1-1Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/></svg> ホーム</button>
 </div>
 
 
@@ -5372,13 +5550,13 @@ body{
 </div>
 
 <div id="memberRegistryPanel" class="card hidden"><h2>登録メンバーの管理</h2><p class="small">最大20人。登録名をゲーム前の入力欄へ設定できます。</p><div id="memberRegistryList"></div><div style="display:flex;gap:6px"><input id="newRegisteredName" maxlength="4" placeholder="名前（4文字）" style="min-width:0;flex:1"><button class="primary" style="width:auto" onclick="addRegisteredMember()">追加</button></div><button class="secondary back" onclick="closeRegistryToNames()">前の画面に戻る</button></div>
-<div id="personalStatsPanel" class="card hidden"><div class="personal-page-header"><h2>📈 個人成績確認</h2><button type="button" class="personal-home-icon" onclick="closePersonalPanels()" aria-label="ホーム画面に戻る" title="ホーム画面に戻る">⌂</button></div><p class="small">同じ日に3セット以上の成績だけ記録。記録のある日を等間隔に表示します。</p>
+<div id="personalStatsPanel" class="card hidden"><div class="personal-page-header"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4v15.5h16.5" fill="none" stroke="#8a5a2b" stroke-width="1.8" stroke-linecap="round"/><path d="M6.5 15.5 10 11l3 2.5 4.5-6" fill="none" stroke="#2f8f2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.5" cy="7.5" r="1.8" fill="#f5a623"/></svg> 個人成績確認</h2><button type="button" class="personal-home-icon" onclick="closePersonalPanels()" aria-label="ホーム画面に戻る" title="ホーム画面に戻る"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 11 12 3.5 20.5 11v8.5a1 1 0 0 1-1 1h-4.8v-6.2H9.3v6.2H4.5a1 1 0 0 1-1-1Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/></svg></button></div><p class="small">同じ日に3セット以上の成績だけ記録。記録のある日を等間隔に表示します。</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap"><select id="personalMember" onchange="renderPersonalStats()" style="flex:1;min-width:100px"></select><button class="secondary" onclick="openMemberRegistry()">メンバー管理</button></div>
 <div id="personalStatsContent"></div><h3>メンバー比較</h3><div id="personalCompareChoices"></div><div id="personalCompareChart"></div>
-<h3>画像出力</h3><p class="small">個人成績・直近20記録日のグラフ・各日の成功数／投擲数を1枚の画像に保存します。</p><button type="button" class="primary" onclick="exportPersonalStatsImage()">📷 個人成績を画像で保存</button>
+<h3>画像出力</h3><p class="small">個人成績・直近20記録日のグラフ・各日の成功数／投擲数を1枚の画像に保存します。</p><button type="button" class="primary" onclick="exportPersonalStatsImage()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7.5" width="17" height="12" rx="3" fill="#4f87cf"/><path d="M8.5 7.5 10 4.8h4L15.5 7.5" fill="#4f87cf"/><circle cx="12" cy="13.5" r="3.4" fill="#fff8e7"/></svg> 個人成績を画像で保存</button>
 <button class="secondary back" onclick="closePersonalPanels()">ホームに戻る</button></div>
 <div id="rulesBook" class="card hidden">
-  <div class="step-title">📖 モルック ルールブック</div>
+  <div class="step-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.2C10 4.8 7 4.2 4 4.8v13.6c3-.6 6 0 8 1.4 2-1.4 5-2 8-1.4V4.8c-3-.6-6 0-8 1.4Z" fill="#fff8e7" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 6.2v13.6" stroke="#d9b078" stroke-width="1.6"/></svg> モルック ルールブック</div>
   <p class="small">初めてでもこれだけ見れば遊べる、基本ルールまとめ。</p>
 
   <div class="rule-hero">
@@ -5388,14 +5566,14 @@ body{
 
   <div class="rule-section-label">① 準備</div>
   <div class="rule-card">
-    <div class="rule-title">🪵 使うもの</div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="8" cy="12" rx="4.6" ry="6" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><ellipse cx="8" cy="12" rx="2.4" ry="3.2" fill="none" stroke="#d9b078" stroke-width="1.3"/><path d="M8 6h9a3 3 0 0 1 0 12H8" fill="#c98a45" stroke="#8a5a2b" stroke-width="1.7"/></svg> 使うもの</div>
     <div class="rule-illust"><div class="wood-stick"></div><div class="pin-mini">7</div><div class="pin-mini">12</div></div>
     <div class="rule-text"><b>モルック</b>：投げる木の棒<br><b>スキットル</b>：1〜12の数字が書かれた12本のピン<br><b>モルッカーリ</b>：投げる位置を示す枠</div>
   </div>
 
   <div class="rule-card">
-    <div class="rule-title">📍 距離と配置</div>
-    <div class="rule-illust"><div class="throw-person">🧍</div><div class="throw-line"></div><div class="pin-mini">1</div><div class="pin-mini">2</div></div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.5S5 15.6 5 9.8A7 7 0 0 1 19 9.8c0 5.8-7 11.7-7 11.7Z" fill="#e55d50" stroke="#b23a30" stroke-width="1.5"/><circle cx="12" cy="9.8" r="2.6" fill="#fff8e7"/></svg> 距離と配置</div>
+    <div class="rule-illust"><div class="throw-person"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="6.4" r="3.4" fill="#f5a623"/><path d="M5.5 20.5c.8-4 3.4-6 6.5-6s5.7 2 6.5 6Z" fill="#4f87cf"/></svg></div><div class="throw-line"></div><div class="pin-mini">1</div><div class="pin-mini">2</div></div>
     <div class="rule-text">モルッカーリから<b>3〜4m</b>離れた場所に、12本のスキットルを決められた形に並べてスタートします。<br><span class="rule-jma-note">※ JMA（日本モルック協会）主催のセットでは<b>3.5mを基準</b>とします。</span></div>
     <div class="skittle-layout">
       <div class="sk-row"><span>7</span><span>9</span><span>8</span></div>
@@ -5408,8 +5586,8 @@ body{
 
   <div class="rule-section-label">② 投げる・得点する</div>
   <div class="rule-card">
-    <div class="rule-title">🎯 モルックを投げる</div>
-    <div class="rule-illust"><div class="throw-person">🧍</div><div class="wood-stick"></div><div style="font-size:20px">➜</div><div class="pin-mini">10</div></div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg> モルックを投げる</div>
+    <div class="rule-illust"><div class="throw-person"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="6.4" r="3.4" fill="#f5a623"/><path d="M5.5 20.5c.8-4 3.4-6 6.5-6s5.7 2 6.5 6Z" fill="#4f87cf"/></svg></div><div class="wood-stick"></div><div style="font-size:20px">➜</div><div class="pin-mini">10</div></div>
     <div class="rule-text">決めた順番で1投ずつ交代。モルックは基本的に<b>下手投げ</b>でスキットルを狙います。</div>
   </div>
 
@@ -5419,23 +5597,23 @@ body{
   </div>
 
   <div class="rule-card rule-caution">
-    <div class="rule-title">⚠️ 「倒れた」の判定</div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.8 21.5 20h-19Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="#8a5a2b" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.3" fill="#8a5a2b"/></svg> 「倒れた」の判定</div>
     <div class="rule-text">スキットルが他のスキットルやモルックに<b>もたれかかり、完全に地面についていない場合は得点に数えません。</b></div>
   </div>
 
   <div class="rule-card">
-    <div class="rule-title">🌲 倒したあとは？</div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8 16.5 10h-2.4l3.6 5.6h-3l3 4.4H6.3l3-4.4h-3L9.9 10H7.5Z" fill="#2f8f2e"/><rect x="10.8" y="19.4" width="2.4" height="2.4" fill="#8a5a2b"/></svg> 倒したあとは？</div>
     <div class="rule-text">倒れたスキットルは<b>倒れて止まったその場所で立て直します。</b>元の場所には戻しません。セットが進むほど配置が広がっていきます。</div>
   </div>
 
   <div class="rule-section-label">③ 勝敗・特殊ルール</div>
   <div class="rule-card rule-win">
-    <div class="rule-title">🏆 50点ぴったりで勝利</div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12V8a6 6 0 0 1-12 0Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7"/><path d="M6 5H3.8a3.4 3.4 0 0 0 3.4 4.6M18 5h2.2a3.4 3.4 0 0 1-3.4 4.6" fill="none" stroke="#b97e10" stroke-width="1.7"/><path d="M12 14v3.2M8 20.5h8M9.6 17.2h4.8l.8 3.3H8.8Z" fill="#f2b824" stroke="#b97e10" stroke-width="1.4"/></svg> 50点ぴったりで勝利</div>
     <div class="rule-text">先に合計<b>50点ちょうど</b>になったチームが勝ち。その時点でセット終了です。</div>
   </div>
 
   <div class="rule-card rule-burst">
-    <div class="rule-title">⚠️ 50点を超えたら</div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.8 21.5 20h-19Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="#8a5a2b" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.3" fill="#8a5a2b"/></svg> 50点を超えたら</div>
     <div class="over50-illust"><b>46</b><span>＋5点</span><b>51</b><span>→</span><b>25</b></div>
     <div class="rule-text">50点を超えてしまったら<b>25点に戻って</b>セットを続けます。</div>
     <div class="rule-example"><b>46点 ＋ 5点 ＝ 51点</b><br>→ 25点に戻る</div>
@@ -5444,23 +5622,23 @@ body{
   <div class="rule-card rule-miss">
     <div class="rule-title">⭕ 3回連続MISSで失格</div>
     <div class="rule-text">スキットルを1本も倒せず<b>0点が3回連続</b>すると、そのセットは失格になります。</div>
-    <div class="miss-demo"><span>🔴</span><span>🔴</span><span>🔴</span><b> → 失格</b></div>
+    <div class="miss-demo"><span class="miss-dot"></span><span class="miss-dot"></span><span class="miss-dot"></span><b> → 失格</b></div>
   </div>
 
   <div class="rule-card">
-    <div class="rule-title">🚫 フォルト</div>
+    <div class="rule-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.6" fill="#fff8e7" stroke="#e55d50" stroke-width="2.2"/><path d="M6 6l12 12" stroke="#e55d50" stroke-width="2.2"/></svg> フォルト</div>
     <div class="rule-text">投擲時にモルッカーリに触れたり、踏み越えたりするとそのターンの得点は<b>0点</b>になります。</div>
   </div>
 
   <div class="rule-mini-note">※ このページはプレー中に確認しやすいよう、基本ルールを簡潔にまとめています。</div>
-  <a class="official-rule-link" href="https://share.google/sNBYD4Xy6a3H2CTSa" target="_blank" rel="noopener noreferrer">📘 公式ルールブックを確認する <span>↗</span></a>
+  <a class="official-rule-link" href="https://share.google/sNBYD4Xy6a3H2CTSa" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.2C10 4.8 7 4.2 4 4.8v13.6c3-.6 6 0 8 1.4 2-1.4 5-2 8-1.4V4.8c-3-.6-6 0-8 1.4Z" fill="#fff8e7" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 6.2v13.6" stroke="#d9b078" stroke-width="1.6"/></svg> 公式ルールブックを確認する <span>↗</span></a>
   <div class="external-link-note">※ 外部ページが開きます。</div>
   <button class="secondary back" onclick="closeRules()">ホームに戻る</button>
 </div>
 
 <div id="savedGames" class="card hidden">
   <div class="saved-games-head">
-    <div class="step-title">📚 過去のセット</div>
+    <div class="step-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.2C10 4.8 7 4.2 4 4.8v13.6c3-.6 6 0 8 1.4 2-1.4 5-2 8-1.4V4.8c-3-.6-6 0-8 1.4Z" fill="#fff8e7" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 6.2v13.6" stroke="#d9b078" stroke-width="1.6"/></svg> 過去のセット</div>
     <button class="saved-clear-all" onclick="deleteAllSavedGames()">すべて削除</button>
   </div>
   <p class="small">終了したセットはこの端末に自動保存されます。</p>
@@ -5477,14 +5655,14 @@ body{
 
 <div id="names" class="card hidden">
   <div class="names-top-grid">
-    <div class="names-heading-row"><div class="step-title">🎯 ゲームスタート！</div><button type="button" class="names-home-icon" onclick="backToSetup()" aria-label="ホーム画面に戻る" title="ホーム画面に戻る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></button></div>
-    <div class="names-picker-row"><button type="button" class="names-picker-btn" onclick="openRegisteredPicker()">👥 登録済みメンバーから選ぶ</button></div>
-    <button type="button" class="names-registry-btn" onclick="openMemberRegistry()">👥 <span>登録メンバー管理</span></button>
+    <div class="names-heading-row"><div class="step-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg> ゲームスタート！</div><button type="button" class="names-home-icon" onclick="backToSetup()" aria-label="ホーム画面に戻る" title="ホーム画面に戻る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></button></div>
+    <div class="names-picker-row"><button type="button" class="names-picker-btn" onclick="openRegisteredPicker()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8.6" r="3.3" fill="#57b84a"/><path d="M3.2 20c.7-3.4 3-5 5.8-5s5.1 1.6 5.8 5Z" fill="#57b84a"/><circle cx="17" cy="9.4" r="2.7" fill="#f5a623"/><path d="M16.4 14.9c2.4.3 3.9 1.9 4.4 5.1h-4.2c-.3-2-.8-3.6-1.6-4.8.5-.2.9-.3 1.4-.3Z" fill="#f5a623"/></svg> 登録済みメンバーから選ぶ</button></div>
+    <button type="button" class="names-registry-btn" onclick="openMemberRegistry()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8.6" r="3.3" fill="#57b84a"/><path d="M3.2 20c.7-3.4 3-5 5.8-5s5.1 1.6 5.8 5Z" fill="#57b84a"/><circle cx="17" cy="9.4" r="2.7" fill="#f5a623"/><path d="M16.4 14.9c2.4.3 3.9 1.9 4.4 5.1h-4.2c-.3-2-.8-3.6-1.6-4.8.5-.2.9-.3 1.4-.3Z" fill="#f5a623"/></svg> <span>登録メンバー管理</span></button>
   </div>
   <div id="registeredPicker" class="hidden"><p class="small">入力するメンバー欄を選んでから名前をタップしてください。</p><div id="quickRegisteredMembers"></div><button class="secondary" onclick="closeRegisteredPicker()">閉じる</button></div>
   
   <div class="name-list" id="nameList"></div>
-  <button class="primary" onclick="startGame()">セット開始 🎯</button>
+  <button class="primary" onclick="startGame()">セット開始 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg></button>
   <button class="secondary back" onclick="backToSetup()">ホーム画面に戻る</button>
 </div>
 
@@ -5492,7 +5670,7 @@ body{
   <div class="step-title">次のセットの投球順</div>
   <p class="order-note">前のセットと逆順が初期設定です。必要なら ↑ ↓ で変更できます。</p>
   <div id="orderList" class="order-list"></div>
-  <button class="primary" onclick="startNextGame()">この順番でセット開始 🎯</button>
+  <button class="primary" onclick="startNextGame()">この順番でセット開始 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg></button>
   <button class="secondary back" onclick="cancelOrderChange()">結果に戻る</button>
 </div>
 
@@ -5515,7 +5693,7 @@ body{
     <div class="turn score-actions">
       <button class="secondary" onclick="undoLast()">↶ 戻す</button>
       <button class="miss-btn action-miss" onclick="registerMiss()">MISS</button>
-        <button id="wrongHitBtn" class="action-wrong-hit" onclick="toggleWrongHit()">🎯 誤ヒット</button>
+        <button id="wrongHitBtn" class="action-wrong-hit" onclick="toggleWrongHit()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg> 誤ヒット</button>
       <button class="primary" onclick="registerScore()">得点登録</button>
     </div>
   </div>
@@ -5537,7 +5715,7 @@ body{
     <div class="history" id="history"></div>
   </div>
 
-  <button id="gameBottomHome" class="game-bottom-home" onclick="goHome()">⌂ ホームに戻る</button>
+  <button id="gameBottomHome" class="game-bottom-home" onclick="goHome()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 11 12 3.5 20.5 11v8.5a1 1 0 0 1-1 1h-4.8v-6.2H9.3v6.2H4.5a1 1 0 0 1-1-1Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/></svg> ホームに戻る</button>
 </div>
 </div></div>
 
@@ -5600,7 +5778,7 @@ function stopGameTimer(){
   updateGameTimer();
 }
 function elapsedResultHtml(){
-  return gameStartedAt ? `<div class="elapsed-result">⏱ 経過時間 <b>${formatElapsed(currentElapsedMs())}</b></div>` : '';
+  return gameStartedAt ? `<div class="elapsed-result"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.6" fill="#fff8e7" stroke="#8a5a2b" stroke-width="1.8"/><path d="M12 7.5V12l3.2 2" fill="none" stroke="#2f8f2e" stroke-width="2" stroke-linecap="round"/></svg> 経過時間 <b>${formatElapsed(currentElapsedMs())}</b></div>` : '';
 }
 
 
@@ -5787,9 +5965,9 @@ function openSavedGameDetail(id){
   }];
   const cumulative=(g.seriesTeams&&g.seriesTeams.length)?g.seriesTeams:g.teams||[];
   $('savedGameDetailContent').innerHTML=`
-    <div class="step-title">📚 セット詳細</div>
+    <div class="step-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.2C10 4.8 7 4.2 4 4.8v13.6c3-.6 6 0 8 1.4 2-1.4 5-2 8-1.4V4.8c-3-.6-6 0-8 1.4Z" fill="#fff8e7" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 6.2v13.6" stroke="#d9b078" stroke-width="1.6"/></svg> セット詳細</div>
     <div class="saved-series-summary" id="savedSeriesCapture">
-      <div class="saved-team-top"><b>📊 累計成績</b><b>${g.seriesGames||sets.length}セット</b></div>
+      <div class="saved-team-top"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4v15.5h16.5" fill="none" stroke="#8a5a2b" stroke-width="1.8" stroke-linecap="round"/><rect x="7" y="12" width="3.2" height="6" rx="1" fill="#57b84a"/><rect x="11.6" y="8.5" width="3.2" height="9.5" rx="1" fill="#f5a623"/><rect x="16.2" y="5.5" width="3.2" height="12.5" rx="1" fill="#4f87cf"/></svg> 累計成績</b><b>${g.seriesGames||sets.length}セット</b></div>
       ${cumulative.map((t,ti)=>`
         <div style="padding:8px 0;${ti?'border-top:1px solid #dfe7e1':''}">
           <div class="saved-team-top"><b>${escapeHtml(t.name)}</b><b>${t.wins!=null?(t.wins||0)+'勝・':''}${t.score||0}点</b></div>
@@ -5809,12 +5987,12 @@ function openSavedGameDetail(id){
               
             </div>`).join('')}
         </div>`).join('')}
-      <button class="saved-image-btn" onclick="saveSavedResultImage(${Number(g.id)},'series',-1)">📥 累計成績を保存</button>
+      <button class="saved-image-btn" onclick="saveSavedResultImage(${Number(g.id)},'series',-1)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5v10M7.8 9.8 12 14l4.2-4.2" fill="none" stroke="#2f8f2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 17.5h15v3h-15Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.5"/></svg> 累計成績を保存</button>
     </div>
     <div style="font-weight:900;margin:13px 0 8px">セット別</div>
     ${sets.map((set,si)=>`
       <div class="saved-set-card" id="savedSetCapture${si}">
-        <div class="saved-set-title"><span>第${set.setNumber||si+1}セット</span><span class="saved-set-title-right"><span class="saved-set-time">⏱ ${formatElapsed(savedSetDurationMs(set))}</span><span>🏆 ${escapeHtml(set.winner||'結果なし')}</span></span></div>
+        <div class="saved-set-title"><span>第${set.setNumber||si+1}セット</span><span class="saved-set-title-right"><span class="saved-set-time"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.6" fill="#fff8e7" stroke="#8a5a2b" stroke-width="1.8"/><path d="M12 7.5V12l3.2 2" fill="none" stroke="#2f8f2e" stroke-width="2" stroke-linecap="round"/></svg> ${formatElapsed(savedSetDurationMs(set))}</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12V8a6 6 0 0 1-12 0Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7"/><path d="M6 5H3.8a3.4 3.4 0 0 0 3.4 4.6M18 5h2.2a3.4 3.4 0 0 1-3.4 4.6" fill="none" stroke="#b97e10" stroke-width="1.7"/><path d="M12 14v3.2M8 20.5h8M9.6 17.2h4.8l.8 3.3H8.8Z" fill="#f2b824" stroke="#b97e10" stroke-width="1.4"/></svg> ${escapeHtml(set.winner||'結果なし')}</span></span></div>
         ${(set.teams||[]).map(t=>`
           <div class="saved-team saved-team-full">
             <div class="saved-team-top"><b>${t.rank||''}位　${escapeHtml(t.name)}</b><b>${t.score||0}点</b></div>
@@ -5839,9 +6017,9 @@ function openSavedGameDetail(id){
           </div>`).join('')}
         <div style="font-weight:800;font-size:11px;margin:9px 0 5px">投擲履歴</div>
         ${throwHistoryMarkupByTeam(set.history||[],set.teams||[])}
-        <button class="saved-image-btn" onclick="saveSavedResultImage(${Number(g.id)},'set',${si})">📥 このセットの結果を保存</button>
+        <button class="saved-image-btn" onclick="saveSavedResultImage(${Number(g.id)},'set',${si})"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5v10M7.8 9.8 12 14l4.2-4.2" fill="none" stroke="#2f8f2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 17.5h15v3h-15Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.5"/></svg> このセットの結果を保存</button>
       </div>`).join('')}
-    <button class="secondary saved-detail-home-btn" onclick="goHome()">🏠 ホームに戻る</button>`;
+    <button class="secondary saved-detail-home-btn" onclick="goHome()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 11 12 3.5 20.5 11v8.5a1 1 0 0 1-1 1h-4.8v-6.2H9.3v6.2H4.5a1 1 0 0 1-1-1Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7" stroke-linejoin="round"/></svg> ホームに戻る</button>`;
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
@@ -5851,13 +6029,13 @@ function buildSavedSeriesLikeLive(g){
   const wrap=document.createElement('div');
   wrap.className='card session capture-card';
   wrap.innerHTML=`
-    <div style="font-size:20px;font-weight:800">📊 累計成績</div>
+    <div style="font-size:20px;font-weight:800"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4v15.5h16.5" fill="none" stroke="#8a5a2b" stroke-width="1.8" stroke-linecap="round"/><rect x="7" y="12" width="3.2" height="6" rx="1" fill="#57b84a"/><rect x="11.6" y="8.5" width="3.2" height="9.5" rx="1" fill="#f5a623"/><rect x="16.2" y="5.5" width="3.2" height="12.5" rx="1" fill="#4f87cf"/></svg> 累計成績</div>
     <div class="small">全 ${games} セット</div>
     <div class="session-grid">
       ${cumulative.map(t=>`
         <div class="session-player">
           <b>${escapeHtml(t.name)}</b>
-          <div class="cumulative-team-top"><b>🏆 ${t.wins||0}勝</b><b>累計 ${t.score||0}点</b></div>
+          <div class="cumulative-team-top"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12V8a6 6 0 0 1-12 0Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7"/><path d="M6 5H3.8a3.4 3.4 0 0 0 3.4 4.6M18 5h2.2a3.4 3.4 0 0 1-3.4 4.6" fill="none" stroke="#b97e10" stroke-width="1.7"/><path d="M12 14v3.2M8 20.5h8M9.6 17.2h4.8l.8 3.3H8.8Z" fill="#f2b824" stroke="#b97e10" stroke-width="1.4"/></svg> ${t.wins||0}勝</b><b>累計 ${t.score||0}点</b></div>
           <div class="result-grid cumulative-result-grid">
             <div><div class="label">ミス回数</div><div class="value">${t.misses||0}回</div></div>
             <div><div class="label">ミス率</div><div class="value">${t.turns?((t.misses||0)/t.turns*100).toFixed(0):'0'}%</div></div>
@@ -5902,7 +6080,7 @@ async function saveSavedResultImage(id,kind,setIndex){
 
     const brand=document.createElement('div');
     brand.className='result-capture-brand';
-    brand.textContent='🎯 MOLKKY SCORE';
+    brand.textContent='MOLKKY SCORE+';
     host.appendChild(brand);
 
     const meta=document.createElement('div');
@@ -5962,7 +6140,7 @@ function renderSavedGames(){
       <button class="saved-game-head" onclick="openSavedGameDetail(${Number(g.id)})">
         <div>
           <div class="saved-game-date">${g.favorite?'<span class="saved-favorite-mark">★</span>':''}${formatSavedDate(g.startedAt)}</div>
-          <div class="saved-game-winner">🎯 ${g.seriesGames||1}セット　・　${teams.length}チーム</div>
+          <div class="saved-game-winner"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg> ${g.seriesGames||1}セット　・　${teams.length}チーム</div>
           <div class="saved-game-participants">
             ${teams.map(t=>`<div class="saved-game-teamline"><b>${escapeHtml(t.name)}</b>：${t.wins!=null?(t.wins||0)+'勝・':''}${t.score||0}点</div>`).join('')}
           </div>
@@ -6004,7 +6182,7 @@ function showNames(n){
     if(i<n-1){
       const between=document.createElement('div');
       between.className='registered-between-teams';
-      between.innerHTML='<button type="button" class="names-picker-btn" onclick="openRegisteredPickerForTeam('+ (i+1) +')">👥 登録済みメンバーから選ぶ</button>';
+      between.innerHTML='<button type="button" class="names-picker-btn" onclick="openRegisteredPickerForTeam('+ (i+1) +')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8.6" r="3.3" fill="#57b84a"/><path d="M3.2 20c.7-3.4 3-5 5.8-5s5.1 1.6 5.8 5Z" fill="#57b84a"/><circle cx="17" cy="9.4" r="2.7" fill="#f5a623"/><path d="M16.4 14.9c2.4.3 3.9 1.9 4.4 5.1h-4.2c-.3-2-.8-3.6-1.6-4.8.5-.2.9-.3 1.4-.3Z" fill="#f5a623"/></svg> 登録済みメンバーから選ぶ</button>';
       $('nameList').appendChild(between);
     }
   }
@@ -6188,7 +6366,7 @@ function renderFinishCombos(){
     const first=pairs.slice(0,3);
     const second=pairs.slice(3,7);
     const fmt=arr=>arr.map(x=>`<b>${x[0]}-${x[1]}</b>`).join('');
-    el.innerHTML=`<div class="combo-head">🎯 ${remaining}点の組み合わせ</div>
+    el.innerHTML=`<div class="combo-head"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg> ${remaining}点の組み合わせ</div>
       <div class="combo-row">${fmt(first)}</div>
       ${second.length?`<div class="combo-row">${fmt(second)}</div>`:''}`;
     card.appendChild(el);
@@ -6286,7 +6464,7 @@ function registerScore(){
         gameEnded=true;
         stopGameTimer();
         saveCompletedGame(remaining.name);
-        $('winner').innerHTML=`<div class="win"><div style="font-size:28px">🏆</div><b>${escapeHtml(remaining.name)} の勝利！</b></div>`;
+        $('winner').innerHTML=`<div class="win"><div style="font-size:28px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12V8a6 6 0 0 1-12 0Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7"/><path d="M6 5H3.8a3.4 3.4 0 0 0 3.4 4.6M18 5h2.2a3.4 3.4 0 0 1-3.4 4.6" fill="none" stroke="#b97e10" stroke-width="1.7"/><path d="M12 14v3.2M8 20.5h8M9.6 17.2h4.8l.8 3.3H8.8Z" fill="#f2b824" stroke="#b97e10" stroke-width="1.4"/></svg></div><b>${escapeHtml(remaining.name)} の勝利！</b></div>`;
         render();
         renderResults(remaining.name);
         $('resultTopActions').classList.remove('hidden');
@@ -6302,7 +6480,7 @@ function registerScore(){
     gameEnded=true;
     stopGameTimer();
     saveCompletedGame(p.name);
-    $('winner').innerHTML=`<div class="win"><div style="font-size:28px">🏆</div><b>${escapeHtml(p.name)} の勝利！</b></div>`;
+    $('winner').innerHTML=`<div class="win"><div style="font-size:28px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12V8a6 6 0 0 1-12 0Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7"/><path d="M6 5H3.8a3.4 3.4 0 0 0 3.4 4.6M18 5h2.2a3.4 3.4 0 0 1-3.4 4.6" fill="none" stroke="#b97e10" stroke-width="1.7"/><path d="M12 14v3.2M8 20.5h8M9.6 17.2h4.8l.8 3.3H8.8Z" fill="#f2b824" stroke="#b97e10" stroke-width="1.4"/></svg></div><b>${escapeHtml(p.name)} の勝利！</b></div>`;
     render();
     renderResults(p.name);
     $('resultTopActions').classList.remove('hidden');
@@ -6341,13 +6519,13 @@ function renderSessionSummary(){
   $('sessionSummary').classList.remove('hidden');
   const ranked=[...players].sort((a,b)=>b.wins-a.wins || b.seriesScore-a.seriesScore);
   $('sessionSummary').innerHTML=`
-    <div style="font-size:20px;font-weight:800">📊 累計成績</div>
+    <div style="font-size:20px;font-weight:800"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4v15.5h16.5" fill="none" stroke="#8a5a2b" stroke-width="1.8" stroke-linecap="round"/><rect x="7" y="12" width="3.2" height="6" rx="1" fill="#57b84a"/><rect x="11.6" y="8.5" width="3.2" height="9.5" rx="1" fill="#f5a623"/><rect x="16.2" y="5.5" width="3.2" height="12.5" rx="1" fill="#4f87cf"/></svg> 累計成績</div>
     <div class="small">全 ${seriesGames} セット</div>
     <div class="session-grid">
       ${ranked.map(p=>`
         <div class="session-player">
           <b>${escapeHtml(p.name)}</b>
-          <div class="cumulative-team-top"><b>🏆 ${p.wins}勝</b><b>累計 ${p.seriesScore}点</b></div>
+          <div class="cumulative-team-top"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12V8a6 6 0 0 1-12 0Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7"/><path d="M6 5H3.8a3.4 3.4 0 0 0 3.4 4.6M18 5h2.2a3.4 3.4 0 0 1-3.4 4.6" fill="none" stroke="#b97e10" stroke-width="1.7"/><path d="M12 14v3.2M8 20.5h8M9.6 17.2h4.8l.8 3.3H8.8Z" fill="#f2b824" stroke="#b97e10" stroke-width="1.4"/></svg> ${p.wins}勝</b><b>累計 ${p.seriesScore}点</b></div>
           <div class="result-grid cumulative-result-grid">
             <div><div class="label">ミス回数</div><div class="value">${p.seriesMisses||0}回</div></div>
             <div><div class="label">ミス率</div><div class="value">${teamMissRate(p,true)}%</div></div>
@@ -6374,7 +6552,7 @@ function renderSessionSummary(){
       <button class="end-action-btn" onclick="goHome()">ホームに戻る</button>
       <button class="end-action-btn" onclick="nextGame()">次のセット</button>
     </div>
-    <button class="end-action-btn result-share-btn result-share-wide" onclick="saveResultSectionImage('series')">📥 累計成績を保存</button>`;
+    <button class="end-action-btn result-share-btn result-share-wide" onclick="saveResultSectionImage('series')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5v10M7.8 9.8 12 14l4.2-4.2" fill="none" stroke="#2f8f2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 17.5h15v3h-15Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.5"/></svg> 累計成績を保存</button>`;
 }
 
 function nextGame(){
@@ -6553,7 +6731,7 @@ function renderResults(winnerName){
   const ranking=[...players].sort((a,b)=>b.score-a.score);
   $('result').classList.remove('hidden');
   $('result').innerHTML=`
-    <div class="result-heading-row"><div class="result-title">🏆 セットリザルト</div><div class="result-set-time">⏱ ${formatElapsed(currentElapsedMs())}</div></div>
+    <div class="result-heading-row"><div class="result-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12V8a6 6 0 0 1-12 0Z" fill="#ffd93b" stroke="#b97e10" stroke-width="1.7"/><path d="M6 5H3.8a3.4 3.4 0 0 0 3.4 4.6M18 5h2.2a3.4 3.4 0 0 1-3.4 4.6" fill="none" stroke="#b97e10" stroke-width="1.7"/><path d="M12 14v3.2M8 20.5h8M9.6 17.2h4.8l.8 3.3H8.8Z" fill="#f2b824" stroke="#b97e10" stroke-width="1.4"/></svg> セットリザルト</div><div class="result-set-time"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.6" fill="#fff8e7" stroke="#8a5a2b" stroke-width="1.8"/><path d="M12 7.5V12l3.2 2" fill="none" stroke="#2f8f2e" stroke-width="2" stroke-linecap="round"/></svg> ${formatElapsed(currentElapsedMs())}</div></div>
     <div class="small" style="margin-bottom:10px">${winnerName?escapeHtml(winnerName)+' が勝利！':''}</div>
     <div style="display:grid;gap:8px">
       ${ranking.map((p,i)=>{
@@ -6585,9 +6763,9 @@ function renderResults(winnerName){
         </div>`;
       }).join('')}
     </div>
-    <div style="font-weight:900;margin:13px 0 5px">🎯 投擲履歴</div>
+    <div style="font-weight:900;margin:13px 0 5px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 20.5 L10 5.5 Q12 3.5 14 5.5 L15.5 20.5 Q12 22 8.5 20.5Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.7"/><circle cx="12" cy="13" r="1.8" fill="#8a5a2b"/></svg> 投擲履歴</div>
     ${throwHistoryMarkupByTeam(history,players)}
-    <button class="secondary result-share-btn result-share-wide" onclick="saveResultSectionImage('set')">📥 このセットの結果を保存</button>`;
+    <button class="secondary result-share-btn result-share-wide" onclick="saveResultSectionImage('set')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5v10M7.8 9.8 12 14l4.2-4.2" fill="none" stroke="#2f8f2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 17.5h15v3h-15Z" fill="#fbe7c3" stroke="#8a5a2b" stroke-width="1.5"/></svg> このセットの結果を保存</button>`;
 }
 
 
@@ -6719,7 +6897,7 @@ function buildResultCapture(kind){
 
   const brand=document.createElement('div');
   brand.className='result-capture-brand';
-  brand.textContent='🎯 MOLKKY SCORE';
+  brand.textContent='MOLKKY SCORE+';
   host.appendChild(brand);
 
   const meta=document.createElement('div');
@@ -6830,7 +7008,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v37.3</div>
+<div id="appVersionBadge">Web v37.5</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
