@@ -4356,6 +4356,75 @@ button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-v
   .win:after{display:none}
   .confetti-piece{display:none}
 }
+
+/* ============================================================
+   v34.1 home hero — integrated title panel & menu polish
+   ============================================================ */
+body{
+  background:
+    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
+    radial-gradient(rgba(23,96,63,.055) 1.2px, transparent 1.3px),
+    linear-gradient(180deg,#eef4ec 0%,#e4efe3 46%,#ddeadd 100%);
+  background-size:auto,22px 22px,auto;
+}
+.title-row:not(.non-home){display:block}
+.hero{
+  position:relative;overflow:hidden;
+  border-radius:26px;
+  padding:24px 18px 20px;
+  margin:2px 0 16px;
+  background:
+    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.20) 0%, rgba(255,255,255,0) 52%),
+    linear-gradient(158deg,#1a6a44 0%,#124d32 52%,#0f3d2c 100%);
+  box-shadow:0 16px 34px rgba(15,61,44,.30),inset 0 1px 0 rgba(255,255,255,.18);
+  text-align:center;
+  animation:heroIn .5s cubic-bezier(.2,.9,.3,1) both;
+}
+.hero:after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:4px;
+  background:linear-gradient(90deg,#c99b60,#e9c46a 45%,#c99b60);
+}
+@keyframes heroIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero-pins{position:absolute;right:-6px;bottom:0;width:220px;height:120px;pointer-events:none}
+.hero #appTitle.molkky-logo-image{width:min(88%,350px)!important;padding:0!important}
+.hero #appTitle.molkky-logo-image img{
+  max-height:118px!important;
+  filter:drop-shadow(0 3px 10px rgba(0,0,0,.28));
+}
+.hero-tagline{
+  margin-top:10px;color:#f3e9d2;font-size:13px;font-weight:700;
+  letter-spacing:.14em;text-shadow:0 1px 2px rgba(0,0,0,.25);
+}
+.hero-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:13px}
+.hero-chips span{
+  font-size:11.5px;font-weight:800;color:#fdf6e3;letter-spacing:.04em;
+  background:rgba(255,255,255,.13);
+  border:1px solid rgba(255,255,255,.22);
+  padding:5px 11px;border-radius:999px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16);
+}
+.title-row.non-home .hero,body:has(#setup.hidden) .hero{display:none!important}
+body.home-screen .home-play{
+  background:linear-gradient(180deg,#ffffff,#f2f8f0);
+  border-color:#cfe2d2;
+}
+.home-section-icon{
+  border-radius:16px!important;
+  background:linear-gradient(180deg,#ffffff,#eaf3ea)!important;
+  border:1px solid #d8e6da!important;
+  box-shadow:0 3px 8px rgba(15,61,44,.10),inset 0 1px 0 #fff!important;
+  overflow:hidden;
+}
+.home-section{margin-bottom:14px}
+.home-link-section{position:relative;overflow:hidden}
+.home-link-section:before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,#2e8b57,#17603f);
+  opacity:.85;
+}
+.team-btn{border-radius:16px!important;padding:15px 0!important;font-size:16px}
+.team-btn:active{transform:translateY(1px) scale(.98)}
+@media (prefers-reduced-motion: reduce){.hero{animation:none}}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -4474,7 +4543,25 @@ button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-v
 <body class="home-screen">
 <div id="app"><div class="wrap">
 <div class="title-row">
-  <h1 id="appTitle" class="molkky-logo-image"><img src="./logo.webp" alt="MOLKKY SCORE"></h1>
+  <div class="hero">
+    <svg class="hero-pins" viewBox="0 0 220 120" aria-hidden="true">
+      <g fill="#ffffff">
+        <rect x="150" y="34" width="20" height="62" rx="7" opacity=".10"/>
+        <rect x="176" y="24" width="20" height="72" rx="7" opacity=".14"/>
+        <rect x="124" y="46" width="20" height="50" rx="7" opacity=".07"/>
+      </g>
+      <g fill="#ffffff" font-family="inherit" font-weight="900" text-anchor="middle">
+        <text x="160" y="70" font-size="15" opacity=".22">9</text>
+        <text x="186" y="64" font-size="15" opacity=".26">8</text>
+        <text x="134" y="76" font-size="13" opacity=".16">7</text>
+      </g>
+    </svg>
+    <h1 id="appTitle" class="molkky-logo-image"><img src="./logo.webp" alt="MOLKKY SCORE"></h1>
+    <div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
+    <div class="hero-chips" aria-hidden="true">
+      <span>50点ぴったりで勝利</span><span>バースト判定</span><span>個人成績グラフ</span>
+    </div>
+  </div>
   <button id="headerHome" class="home-icon hidden" onclick="goHome()" aria-label="ホーム画面に戻る" title="ホーム">⌂ ホーム</button>
 </div>
 
@@ -5981,7 +6068,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v34.0</div>
+<div id="appVersionBadge">Web v34.1</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
