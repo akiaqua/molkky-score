@@ -4629,6 +4629,106 @@ body{
   box-shadow:0 5px 0 #c04a34,0 12px 20px rgba(240,80,63,.25),inset 0 1px 0 rgba(255,255,255,.6)!important;
 }
 @media (prefers-reduced-motion: reduce){.win:before{animation:none}}
+
+/* v36.6 refined: delicate shading, depth, natural gradients, material feel */
+:root{
+  --ac-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 2px 4px rgba(120,100,60,.06),0 8px 18px rgba(120,100,60,.08),0 20px 36px rgba(120,100,60,.07);
+}
+body{
+  background:
+    radial-gradient(120% 60% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 55%),
+    linear-gradient(180deg,#fdf8ea 0%,#f8f0dc 48%,#f0f3da 100%);
+}
+.card{
+  border:2px solid #e9dfc9;
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,253,246,.4) 38%,rgba(248,241,220,.25)),
+    repeating-linear-gradient(0deg, rgba(200,155,109,.022) 0 3px, transparent 3px 6px),
+    #fffdf6;
+  box-shadow:var(--ac-shadow);
+}
+.card:after{border-color:rgba(200,155,109,.20)}
+.hero:before{display:none}
+.hero .hero-cloud{display:none}
+.hero{
+  background:
+    radial-gradient(130% 90% at 20% -20%, rgba(255,255,255,.32) 0%, rgba(255,255,255,0) 52%),
+    linear-gradient(168deg,#93d9f0 0%,#7ed491 52%,#4cab5e 100%);
+  box-shadow:0 6px 0 #2c6e3a,0 16px 30px rgba(63,153,80,.24),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -14px 24px rgba(44,110,58,.14);
+}
+.win:before{display:none}
+.win{
+  background:linear-gradient(160deg,#74d488,#43a854 55%,#358546);
+  box-shadow:0 6px 0 #256032,0 16px 30px rgba(53,133,70,.24),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -12px 20px rgba(37,96,50,.18);
+}
+.primary{
+  background:linear-gradient(180deg,#7ddb8d 0%,#54bc66 55%,#43a854 100%);
+  box-shadow:0 5px 0 #2c6e3a,0 12px 24px rgba(63,153,80,.24),inset 0 1px 0 rgba(255,255,255,.6),inset 0 -8px 14px rgba(44,110,58,.16);
+}
+.primary:after{display:none}
+.team-btn{
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 45%),
+    repeating-linear-gradient(93deg,#f3d9ae 0 26px,#eed09c 26px 30px,#f3d9ae 30px 58px);
+  box-shadow:0 5px 0 #a06a34,0 10px 20px rgba(160,106,52,.14),inset 0 1px 0 #fff,inset 0 -8px 12px rgba(160,106,52,.12);
+}
+.keypad button{
+  background:
+    radial-gradient(circle at 38% 30%, rgba(255,255,255,.5), rgba(255,255,255,0) 46%),
+    repeating-radial-gradient(circle at 50% 50%, #f8e5ba 0 5px, #eed09c 5px 9px, #f3d9ae 9px 14px, #e6bd7f 14px 18px);
+  box-shadow:
+    0 5px 0 #5f3d1a,
+    0 10px 18px rgba(120,80,40,.18),
+    inset 0 1px 0 rgba(255,255,255,.7),
+    inset 0 -7px 12px rgba(125,79,36,.16),
+    inset 0 0 0 3px rgba(125,79,36,.4);
+}
+.player{
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,253,246,.4) 40%,rgba(248,241,220,.25)),
+    #fffdf6;
+  box-shadow:var(--ac-shadow);
+}
+.player .score{text-shadow:0 1px 0 rgba(255,248,231,.9),0 3px 8px rgba(63,153,80,.14)}
+.home-section-icon:after{display:none}
+.home-section-icon{
+  box-shadow:0 3px 0 #d8c491,0 8px 16px rgba(160,106,52,.13),inset 0 1px 0 #fff,inset 0 0 0 2px #fffdf6!important;
+}
+.home-link-section{
+  background:linear-gradient(180deg,#fffef9,#f8f1dc);
+  box-shadow:0 3px 0 rgba(160,106,52,.16),0 12px 24px rgba(120,100,60,.10),inset 0 1px 0 #fff;
+}
+.thrower-box{
+  background:linear-gradient(180deg,#fffdf6,#f8f1dc);
+  box-shadow:0 4px 0 rgba(200,155,109,.28),0 12px 22px rgba(120,100,60,.10),inset 0 1px 0 #fff;
+}
+.score-progress{box-shadow:inset 0 1px 3px rgba(120,100,60,.22),inset 0 -1px 0 rgba(255,255,255,.7)}
+.score-progress>i{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 5px rgba(44,110,58,.18)}
+input,select,textarea{box-shadow:inset 0 2px 4px rgba(120,100,60,.08)}
+
+/* v36.7 cute but not childish; satisfying touch */
+:root{--ac-leaf:#5aae6b;--ac-leaf-d:#44975a;--ac-leaf-dd:#337a47}
+body{letter-spacing:.01em;-webkit-tap-highlight-color:transparent}
+button{transition:transform .09s cubic-bezier(.2,.9,.3,1),box-shadow .09s ease,background .15s ease}
+button:active{transform:translateY(3px) scale(.985)}
+.keypad button:active{transform:translateY(4px) scale(.96)}
+.team-btn:active,.primary:active,.secondary:active{transform:translateY(4px) scale(.99)}
+#players .player.active::before{animation:badgeBob 1.8s ease-in-out infinite}
+@keyframes badgeBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.score-pop{animation:scorePop .32s cubic-bezier(.2,1.3,.4,1)}
+@keyframes scorePop{0%{transform:scale(1)}35%{transform:scale(1.13)}100%{transform:scale(1)}}
+.card{border-radius:26px}
+.player{border-radius:24px}
+.hero{border-radius:30px}
+.step-title{font-size:16.5px;letter-spacing:.04em}
+.home-link-title{letter-spacing:.02em}
+.player .score{letter-spacing:.01em}
+#setup,#game,#savedGames,#personalStats,#rules{animation:screenIn .28s cubic-bezier(.2,.9,.3,1) both}
+@keyframes screenIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  #setup,#game,#savedGames,#personalStats,#rules{animation:none}
+  button{transition:none}
+}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -4771,21 +4871,17 @@ body{
     <g transform="translate(-52,18) rotate(-8)">
       <path d="M-13 46 L-10 8 Q0 2 10 8 L13 46 Q0 51 -13 46Z" fill="#f3d9ae" stroke="#a06a34" stroke-width="3"/>
       <text x="0" y="30" text-anchor="middle" font-size="16" font-weight="900" fill="#8a5a2b">7</text>
-      <circle cx="-4.5" cy="38" r="1.7" fill="#5a3d1e"/><circle cx="4.5" cy="38" r="1.7" fill="#5a3d1e"/>
-      <path d="M-3 42 Q0 44.5 3 42" stroke="#5a3d1e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      
     </g>
     <g transform="translate(0,10)">
       <path d="M-15 52 L-11 9 Q0 2 11 9 L15 52 Q0 58 -15 52Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/>
       <text x="0" y="34" text-anchor="middle" font-size="18" font-weight="900" fill="#8a5a2b">8</text>
-      <circle cx="-5" cy="43" r="1.9" fill="#5a3d1e"/><circle cx="5" cy="43" r="1.9" fill="#5a3d1e"/>
-      <path d="M-3.5 47.5 Q0 50.5 3.5 47.5" stroke="#5a3d1e" stroke-width="2" fill="none" stroke-linecap="round"/>
-      <circle cx="-9" cy="46" r="2.6" fill="#ffb3a0" opacity=".85"/><circle cx="9" cy="46" r="2.6" fill="#ffb3a0" opacity=".85"/>
+      
     </g>
     <g transform="translate(52,18) rotate(8)">
       <path d="M-13 46 L-10 8 Q0 2 10 8 L13 46 Q0 51 -13 46Z" fill="#f3d9ae" stroke="#a06a34" stroke-width="3"/>
       <text x="0" y="30" text-anchor="middle" font-size="16" font-weight="900" fill="#8a5a2b">9</text>
-      <circle cx="-4.5" cy="38" r="1.7" fill="#5a3d1e"/><circle cx="4.5" cy="38" r="1.7" fill="#5a3d1e"/>
-      <path d="M-3 42 Q0 44.5 3 42" stroke="#5a3d1e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      
     </g>
   </g>
   <g>
@@ -6309,7 +6405,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v36.5</div>
+<div id="appVersionBadge">Web v36.7</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
