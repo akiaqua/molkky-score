@@ -4241,479 +4241,218 @@ html body #app #savedGameDetail #savedGameDetailContent .saved-team .saved-membe
  #names .names-registry-btn{font-size:10px!important;letter-spacing:-.06em!important}
 }
 
-/* ============================================================
-   v34 design polish — clean, airy, refined
-   ============================================================ */
-:root{
-  --ink:#17231d;
-  --muted:#5f7166;
-  --line:#dce7de;
-  --green-900:#0f3d2c;
-  --green-700:#17603f;
-  --green-500:#2e8b57;
-  --green-100:#e8f3ea;
-  --cream:#fff8ea;
-  --wood:#c99b60;
-  --radius:20px;
-  --shadow-card:0 1px 2px rgba(15,61,44,.05),0 10px 28px rgba(15,61,44,.09);
-  --shadow-btn:0 2px 0 rgba(15,61,44,.22),0 8px 18px rgba(15,61,44,.14);
-}
-body{
-  background:
-    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
-    linear-gradient(180deg,#eef4ec 0%,#e4efe3 46%,#ddeadd 100%);
-  color:var(--ink);
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
-}
-#app{background:transparent}
-.card{
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow-card);
-}
-.step-title{letter-spacing:.02em;font-weight:900}
-.small{line-height:1.65}
-button{transition:transform .12s ease,box-shadow .18s ease,background-color .18s ease,filter .18s ease}
-button:active{transform:translateY(1px) scale(.985)}
-button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{
-  outline:3px solid rgba(46,139,87,.55);outline-offset:2px;
-}
-.primary{
-  background:linear-gradient(180deg,#1e7349 0%,#14532f 100%);
-  box-shadow:var(--shadow-btn);
-}
-.primary:hover{filter:brightness(1.05)}
-.secondary{background:linear-gradient(180deg,#f2f7f2,#e4efe5);border:1px solid #cfdfd2}
-.team-btn{
-  background:linear-gradient(180deg,#ffffff,#eef5ee);
-  border:1.5px solid #cfdfd2;
-  box-shadow:0 2px 0 rgba(15,61,44,.10),0 8px 16px rgba(15,61,44,.07);
-}
-.team-btn:hover{border-color:#9fc4a8}
-.keypad button{
-  background:linear-gradient(180deg,#ffffff,#eaf2ea);
-  border:1px solid #d3e1d5;
-  box-shadow:0 2px 0 rgba(15,61,44,.12);
-  font-size:19px;font-weight:900;font-variant-numeric:tabular-nums;
-}
-.keypad button.score-selected{
-  background:linear-gradient(180deg,#20724a,#124d32);
-  box-shadow:0 0 0 3px rgba(46,139,87,.35),0 6px 14px rgba(15,61,44,.25);
-}
-.miss-btn{background:linear-gradient(180deg,#d84a42,#b2332b)!important;box-shadow:0 2px 0 rgba(120,20,15,.35)}
-.player{
-  border-radius:18px;
-  transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease,background .25s ease;
-}
-.player .score{font-variant-numeric:tabular-nums;letter-spacing:.01em}
-@keyframes scorePop{
-  0%{transform:scale(1)}
-  35%{transform:scale(1.22)}
-  100%{transform:scale(1)}
-}
-.score-pop{animation:scorePop .38s cubic-bezier(.2,1.4,.4,1)}
-.thrower-box{
-  background:linear-gradient(180deg,#fffaf0,#fdf0d3);
-  border:1px solid #ecd9a8;
-  box-shadow:inset 0 1px 0 #fff,0 4px 12px rgba(160,120,40,.10);
-}
-.win{
-  background:linear-gradient(135deg,#1e7349,#0f3d2c 70%);
-  box-shadow:0 12px 28px rgba(15,61,44,.28);
-  position:relative;overflow:hidden;
-}
-.win:after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.20) 48%,transparent 62%);
-  transform:translateX(-120%);
-  animation:winShine 1.6s ease .15s 1 forwards;
-  pointer-events:none;
-}
-@keyframes winShine{to{transform:translateX(120%)}}
-.home-link-section{transition:transform .15s ease,box-shadow .2s ease}
-.home-link-section:hover{box-shadow:0 2px 4px rgba(15,61,44,.06),0 14px 30px rgba(15,61,44,.12)}
-.home-chevron{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:34px;height:34px;border-radius:50%;
-  background:var(--green-100);color:var(--green-700);font-size:22px;
-}
-.throw-history-row:nth-child(even){background:#f7faf7}
-.history{scrollbar-width:thin;scrollbar-color:#c4d6c8 transparent}
-.game-timer-bar{box-shadow:0 3px 0 #cdbb84,0 8px 16px rgba(140,110,40,.12)}
-.confetti-piece{
-  position:fixed;top:-4vh;z-index:9999;pointer-events:none;
-  width:9px;height:14px;border-radius:2px;opacity:0;
-  animation:confettiFall 2.4s ease-in forwards;
-}
-@keyframes confettiFall{
-  0%{opacity:0;transform:translateY(0) rotate(0deg)}
-  8%{opacity:1}
-  100%{opacity:0;transform:translateY(105vh) rotate(560deg)}
-}
-@media (prefers-reduced-motion: reduce){
-  *,*:before,*:after{animation-duration:.001s!important;transition-duration:.001s!important}
-  .win:after{display:none}
-  .confetti-piece{display:none}
-}
 
 /* ============================================================
-   v34.1 home hero — integrated title panel & menu polish
-   ============================================================ */
-body{
-  background:
-    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
-    radial-gradient(rgba(23,96,63,.055) 1.2px, transparent 1.3px),
-    linear-gradient(180deg,#eef4ec 0%,#e4efe3 46%,#ddeadd 100%);
-  background-size:auto,22px 22px,auto;
-}
-.title-row:not(.non-home){display:block}
-.hero{
-  position:relative;overflow:hidden;
-  border-radius:26px;
-  padding:24px 18px 20px;
-  margin:2px 0 16px;
-  background:
-    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.20) 0%, rgba(255,255,255,0) 52%),
-    linear-gradient(158deg,#1a6a44 0%,#124d32 52%,#0f3d2c 100%);
-  box-shadow:0 16px 34px rgba(15,61,44,.30),inset 0 1px 0 rgba(255,255,255,.18);
-  text-align:center;
-  animation:heroIn .5s cubic-bezier(.2,.9,.3,1) both;
-}
-.hero:after{
-  content:"";position:absolute;left:0;right:0;bottom:0;height:4px;
-  background:linear-gradient(90deg,#c99b60,#e9c46a 45%,#c99b60);
-}
-@keyframes heroIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.hero-pins{position:absolute;right:-6px;bottom:0;width:220px;height:120px;pointer-events:none}
-.hero #appTitle.molkky-logo-image{width:min(88%,350px)!important;padding:0!important}
-.hero #appTitle.molkky-logo-image img{
-  max-height:118px!important;
-  filter:drop-shadow(0 3px 10px rgba(0,0,0,.28));
-}
-.hero-tagline{
-  margin-top:10px;color:#f3e9d2;font-size:13px;font-weight:700;
-  letter-spacing:.14em;text-shadow:0 1px 2px rgba(0,0,0,.25);
-}
-.hero-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:13px}
-.hero-chips span{
-  font-size:11.5px;font-weight:800;color:#fdf6e3;letter-spacing:.04em;
-  background:rgba(255,255,255,.13);
-  border:1px solid rgba(255,255,255,.22);
-  padding:5px 11px;border-radius:999px;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.16);
-}
-.title-row.non-home .hero,body:has(#setup.hidden) .hero{display:none!important}
-body.home-screen .home-play{
-  background:linear-gradient(180deg,#ffffff,#f2f8f0);
-  border-color:#cfe2d2;
-}
-.home-section-icon{
-  border-radius:16px!important;
-  background:linear-gradient(180deg,#ffffff,#eaf3ea)!important;
-  border:1px solid #d8e6da!important;
-  box-shadow:0 3px 8px rgba(15,61,44,.10),inset 0 1px 0 #fff!important;
-  overflow:hidden;
-}
-.home-section{margin-bottom:14px}
-.home-link-section{position:relative;overflow:hidden}
-.home-link-section:before{
-  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
-  background:linear-gradient(180deg,#2e8b57,#17603f);
-  opacity:.85;
-}
-.team-btn{border-radius:16px!important;padding:15px 0!important;font-size:16px}
-.team-btn:active{transform:translateY(1px) scale(.98)}
-@media (prefers-reduced-motion: reduce){.hero{animation:none}}
-
-/* ============================================================
-   v34.2 Nintendo-like refresh — clean, bright, tactile
+   v36 Animal Crossing design system
    ============================================================ */
 :root{
-  --n-green:#1faa59; --n-green-d:#14804a; --n-yellow:#ffc93c;
-  --n-coral:#ff6b5e; --n-sky:#3aa7e0; --n-pink:#f06ba8; --n-orange:#ff9f43;
-  --n-ink:#22312a; --n-cream:#fffaf0;
+  --ac-leaf:#58b368; --ac-leaf-d:#3f9950; --ac-leaf-dd:#2c6e3a;
+  --ac-cream:#fff8e7; --ac-paper:#fffdf6; --ac-wood:#c98a45; --ac-wood-d:#8a5a2b;
+  --ac-ink:#5a4a33; --ac-ink-soft:#8a7a63; --ac-line:#e8dfc8;
+  --ac-peach:#ffb27d; --ac-sky:#7ec8e3; --ac-pink:#f7a8c4; --ac-sun:#ffd95e;
+  --ac-shadow:0 4px 0 rgba(160,106,52,.25),0 14px 28px rgba(120,100,60,.12);
 }
+*{box-sizing:border-box}
 body{
   font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
-  background:
-    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
-    radial-gradient(rgba(31,170,89,.06) 1.2px, transparent 1.3px),
-    linear-gradient(180deg,#f2f8ec 0%,#e8f3df 48%,#e0eed6 100%);
-  background-size:auto,22px 22px,auto;
-  color:var(--n-ink);
-}
-.card{
-  border:2px solid #e3efe0;border-radius:24px;
-  box-shadow:0 2px 0 rgba(20,90,50,.05),0 14px 30px rgba(20,90,50,.10);
-}
-.step-title{font-weight:900;letter-spacing:.03em}
-button{border-radius:999px;font-weight:900}
-.primary{
-  background:linear-gradient(180deg,#2cc26a,#149a4e);
-  border:2px solid #0f7a3e;
-  box-shadow:0 4px 0 #0c6634,0 10px 20px rgba(20,128,74,.25);
-  padding:14px 18px;font-size:16px;
-}
-.primary:active{transform:translateY(3px);box-shadow:0 1px 0 #0c6634,0 4px 10px rgba(20,128,74,.2)}
-.secondary{
-  background:linear-gradient(180deg,#ffffff,#eef6ea);
-  border:2px solid #cfe3cf;box-shadow:0 3px 0 #b9d4ba;
-}
-.secondary:active{transform:translateY(2px);box-shadow:0 1px 0 #b9d4ba}
-.team-btn{
-  background:linear-gradient(180deg,#ffffff,#f0f8e8);
-  border:2px solid #cfe3cf;box-shadow:0 4px 0 #b9d4ba;
-  font-size:17px;
-}
-.team-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b9d4ba}
-.keypad{gap:9px}
-.keypad button{
-  border-radius:18px;border:2px solid #d8ead2;
-  background:linear-gradient(180deg,#ffffff,#f0f8e8);
-  box-shadow:0 4px 0 #c4dcbc;
-  font-size:21px;padding:15px 0;
-}
-.keypad button:active{transform:translateY(3px);box-shadow:0 1px 0 #c4dcbc}
-.keypad button.score-selected{
-  background:linear-gradient(180deg,#2cc26a,#149a4e);
-  border-color:#0f7a3e;color:#fff;
-  box-shadow:0 4px 0 #0c6634,0 0 0 4px rgba(44,194,106,.3);
-  transform:scale(1.05);
-}
-.miss-btn{
-  background:linear-gradient(180deg,#ff8577,#f0503f)!important;
-  border:2px solid #cf3527!important;box-shadow:0 4px 0 #a5271b!important;
-}
-.miss-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #a5271b!important}
-.player{border-radius:22px;border:2px solid #e3efe0}
-#players .player:nth-child(1){--team:#1faa59}
-#players .player:nth-child(2){--team:#ff9f43}
-#players .player:nth-child(3){--team:#3aa7e0}
-#players .player:nth-child(4){--team:#f06ba8}
-#players .player .name{
-  display:inline-block;padding:3px 12px;border-radius:999px;
-  background:var(--team,#1faa59);color:#fff!important;font-weight:900;
-  box-shadow:0 2px 0 rgba(0,0,0,.15);
-}
-#players .player.active{
-  border-color:var(--team,#19733f)!important;
-  box-shadow:0 0 0 4px color-mix(in srgb, var(--team,#19733f) 22%, transparent),0 10px 22px rgba(20,90,50,.16)!important;
-}
-#players .player.active::before{background:var(--team,#19733f);animation:badgeBob 1.1s ease-in-out infinite}
-@keyframes badgeBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-#players.ended .player.active::before{display:none}
-#players.ended .player.active{transform:none!important}
-.score-progress{
-  height:10px;border-radius:999px;background:#e7f0e2;overflow:hidden;
-  margin:8px 2px 2px;box-shadow:inset 0 1px 3px rgba(20,90,50,.15);
-}
-.score-progress>i{
-  display:block;height:100%;border-radius:999px;
-  background:linear-gradient(90deg,var(--team,#1faa59),var(--n-yellow));
-  transition:width .45s cubic-bezier(.2,.9,.3,1);
-}
-.thrower-box{
-  background:linear-gradient(180deg,#fff6da,#ffeebd);
-  border:2px solid #f2d98c;border-radius:18px;
-  box-shadow:0 3px 0 #e3c878;
-}
-.win{
-  background:linear-gradient(135deg,#2cc26a,#0f7a3e 75%);
-  border:2px solid #0c6634;border-radius:22px;
-  box-shadow:0 6px 0 #0a5529,0 16px 30px rgba(15,122,62,.3);
-  font-size:20px;
-}
-.member-results-title{
-  display:inline-block!important;
-  background:#17603f!important;color:#fff!important;
-  -webkit-text-fill-color:#fff!important;
-  padding:4px 12px;border-radius:999px;
-  font-weight:900;font-size:13px;margin:8px 0 6px;
-  box-shadow:0 2px 0 rgba(15,61,44,.35);
-}
-.hero{
-  background:
-    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.28) 0%, rgba(255,255,255,0) 52%),
-    linear-gradient(158deg,#27b765 0%,#149a4e 52%,#0f7a3e 100%);
-  border:2px solid #0c6634;
-  box-shadow:0 6px 0 #0a5529,0 18px 34px rgba(15,122,62,.3);
-}
-.hero-chips span{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.35)}
-.home-link-section:before{background:linear-gradient(180deg,#2cc26a,#149a4e)}
-.history{font-variant-numeric:tabular-nums}
-@media (prefers-reduced-motion: reduce){
-  #players .player.active::before{animation:none}
-  .score-progress>i{transition:none}
-}
-
-/* ============================================================
-   v34.3 Animal-Crossing-like — soft, cozy, leafy
-   ============================================================ */
-:root{
-  --ac-leaf:#58b368; --ac-leaf-d:#3f9950; --ac-cream:#fff9ec;
-  --ac-peach:#ffb27d; --ac-sky:#7ec8e3; --ac-pink:#f7a8c4; --ac-wood:#c89b6d;
-  --ac-ink:#4a4238; --ac-line:#e8dfc8;
-}
-body{
-  background:
-    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
-    radial-gradient(rgba(200,155,109,.07) 1.3px, transparent 1.4px),
-    linear-gradient(180deg,#fdf6e3 0%,#f7efdb 45%,#eef3d8 100%);
-  background-size:auto,24px 24px,auto;
   color:var(--ac-ink);
+  background:
+    radial-gradient(120% 60% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 55%),
+    radial-gradient(rgba(88,179,104,.07) 1.4px, transparent 1.5px),
+    linear-gradient(180deg,#fdf6e3 0%,#f7efdb 45%,#eef3d8 100%);
+  background-size:auto,26px 26px,auto;
 }
+body:after{
+  content:"";position:fixed;left:0;right:0;bottom:0;height:24px;pointer-events:none;z-index:1;
+  background:radial-gradient(circle at 13px -5px, transparent 14px, rgba(88,179,104,.22) 15px);
+  background-size:27px 27px;
+}
+.wrap{padding-bottom:72px}
 .card{
-  background:#fffdf6;
-  border:2px solid var(--ac-line);
-  border-radius:26px;
-  box-shadow:0 3px 0 rgba(200,155,109,.18),0 14px 28px rgba(120,100,60,.10);
+  background:var(--ac-paper);border:2.5px solid var(--ac-line);border-radius:28px;
+  box-shadow:var(--ac-shadow);position:relative;padding:20px 18px;
 }
-.step-title{color:#5a4a33}
-.small{color:#8a7a63}
+.card:after{
+  content:"";position:absolute;inset:7px;border-radius:22px;pointer-events:none;
+  border:2px dashed rgba(200,155,109,.30);
+}
+.step-title{display:flex;align-items:center;gap:9px;font-weight:900;color:var(--ac-ink);letter-spacing:.03em}
+.step-title:before{
+  content:"";width:17px;height:17px;flex:0 0 auto;background:var(--ac-leaf);
+  border-radius:2px 13px 2px 13px;transform:rotate(-8deg);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.4);
+}
+.small{color:var(--ac-ink-soft)}
+button{font-family:inherit;font-weight:900;cursor:pointer;transition:transform .08s ease,box-shadow .08s ease}
 .primary{
-  background:linear-gradient(180deg,#6fce7f,#43a854);
-  border:2px solid #358546;
-  box-shadow:0 4px 0 #2c6e3a,0 10px 20px rgba(63,153,80,.25);
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background:linear-gradient(180deg,#6fce7f,#43a854);color:#fff;
+  border:2.5px solid var(--ac-leaf-dd);border-radius:999px;
+  box-shadow:0 5px 0 var(--ac-leaf-dd),0 12px 22px rgba(63,153,80,.25);
+  padding:15px 22px;font-size:16.5px;text-shadow:0 1px 0 rgba(44,110,58,.35);
 }
-.primary:active{box-shadow:0 1px 0 #2c6e3a,0 4px 10px rgba(63,153,80,.2)}
+.primary:before{
+  content:"";width:15px;height:15px;flex:0 0 auto;background:#dff5d8;
+  border-radius:2px 12px 2px 12px;transform:rotate(-8deg);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);
+}
+.primary:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ac-leaf-dd)}
 .secondary{
-  background:linear-gradient(180deg,#fffdf6,#f6ecd4);
-  border:2px solid #e3d3ac;box-shadow:0 3px 0 #d8c491;color:#6b5836;
+  background:linear-gradient(180deg,#fffdf6,#f6ecd4);color:#6b5836;
+  border:2.5px solid #e3d3ac;border-radius:999px;box-shadow:0 4px 0 #d8c491;
+  padding:12px 18px;
 }
-.secondary:active{box-shadow:0 1px 0 #d8c491}
+.secondary:active{transform:translateY(3px);box-shadow:0 1px 0 #d8c491}
 .team-btn{
-  background:linear-gradient(180deg,#fffdf6,#f3ecd7);
-  border:2px solid #e3d3ac;box-shadow:0 4px 0 #d8c491;color:#5a4a33;
+  background:linear-gradient(180deg,#fffdf6,#f3ecd7);color:var(--ac-ink);
+  border:2.5px solid #e3d3ac;border-radius:22px;box-shadow:0 5px 0 #d8c491;
+  padding:17px 0;font-size:17px;
 }
-.team-btn:active{box-shadow:0 1px 0 #d8c491}
+.team-btn:active{transform:translateY(4px);box-shadow:0 1px 0 #d8c491}
+.team-btn.selected,.team-btn.active{
+  background:linear-gradient(180deg,#6fce7f,#43a854);color:#fff;border-color:var(--ac-leaf-dd);
+  box-shadow:0 5px 0 var(--ac-leaf-dd);
+}
+/* keypad: round wooden buttons */
+.keypad{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:12px}
 .keypad button{
-  background:linear-gradient(180deg,#fffdf6,#f3ecd7);
-  border:2px solid #e3d3ac;box-shadow:0 4px 0 #d8c491;color:#5a4a33;
-  border-radius:20px;
+  place-self:center;width:100%;max-width:88px;aspect-ratio:1/1;height:auto;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:24px;color:#6b4a26;
+  background:radial-gradient(circle at 35% 30%,#fff6da,#f3d9ae 70%,#e8c39e);
+  border:3px solid var(--ac-wood);
+  box-shadow:0 5px 0 #a06a34,0 10px 18px rgba(160,106,52,.18),inset 0 0 0 3px rgba(255,253,246,.7);
 }
-.keypad button:active{box-shadow:0 1px 0 #d8c491}
+.keypad button:active{transform:translateY(4px);box-shadow:0 1px 0 #a06a34}
 .keypad button.score-selected{
-  background:linear-gradient(180deg,#6fce7f,#43a854);
-  border-color:#358546;box-shadow:0 4px 0 #2c6e3a,0 0 0 4px rgba(111,206,127,.3);
+  background:radial-gradient(circle at 35% 30%,#bff0c9,#58b368 72%,#43a854);
+  border-color:var(--ac-leaf-dd);color:#fff;
+  box-shadow:0 5px 0 var(--ac-leaf-dd),0 0 0 5px rgba(111,206,127,.35);
+  transform:scale(1.07);
 }
 .miss-btn{
-  background:linear-gradient(180deg,#ffb09a,#ff7e66)!important;
-  border-color:#e05a41!important;box-shadow:0 4px 0 #c04a34!important;
+  background:linear-gradient(180deg,#ffb09a,#ff7e66)!important;color:#fff!important;
+  border:2.5px solid #e05a41!important;border-radius:22px!important;box-shadow:0 5px 0 #c04a34!important;
+  padding:16px 0;font-size:16px;
 }
-.player{border:2px solid var(--ac-line);background:#fffdf6}
+.miss-btn:active{transform:translateY(4px);box-shadow:0 1px 0 #c04a34!important}
+.wrong-btn,.undo-btn{border-radius:22px;padding:16px 0;font-size:15.5px}
+/* players */
+#players{padding-top:18px}
+.player{
+  background:var(--ac-paper);border:2.5px solid var(--ac-line);border-radius:26px;
+  box-shadow:var(--ac-shadow);overflow:visible;padding:16px 14px 14px;
+}
 #players .player:nth-child(1){--team:#58b368}
 #players .player:nth-child(2){--team:#ff9e57}
 #players .player:nth-child(3){--team:#5db6dd}
 #players .player:nth-child(4){--team:#f48fb1}
-.score-progress{background:#f1e8cf}
+#players .player .name{
+  display:inline-block;padding:5px 16px;border-radius:16px 16px 16px 5px;
+  background:var(--team,#58b368);color:#fff!important;font-weight:900;font-size:16px;
+  border:2px solid rgba(90,74,51,.25);box-shadow:0 3px 0 rgba(90,74,51,.3);
+}
+#players .player.active{
+  border-color:var(--team,#58b368)!important;
+  box-shadow:0 0 0 4px color-mix(in srgb, var(--team,#58b368) 25%, transparent),var(--ac-shadow)!important;
+  transform:translateY(-3px);
+}
+#players .player.active::before{
+  content:"▶ 投擲中";position:absolute;top:-15px;right:10px;z-index:3;
+  padding:5px 12px;border-radius:999px;background:var(--team,#58b368);color:#fff;
+  border:2.5px solid #fff;box-shadow:0 3px 8px rgba(90,74,51,.25);
+  font-size:11.5px;font-weight:900;animation:badgeBob 1.15s ease-in-out infinite;
+}
+@keyframes badgeBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+#players.ended .player.active::before{display:none}
+#players.ended .player.active{transform:none!important}
+.player .score{font-weight:900;color:var(--ac-leaf-dd)}
+.score-pop{animation:scorePop .38s cubic-bezier(.2,1.6,.4,1)}
+@keyframes scorePop{0%{transform:scale(1)}35%{transform:scale(1.22)}100%{transform:scale(1)}}
+.score-progress{
+  height:13px;border-radius:999px;background:#f1e8cf;margin:9px 2px 3px;
+  box-shadow:inset 0 1px 3px rgba(120,100,60,.2);position:relative;
+}
+.score-progress>i{
+  display:block;height:100%;min-width:15px;border-radius:999px;position:relative;
+  background:linear-gradient(90deg,var(--ac-leaf),#a8e063 60%,var(--ac-sun));
+  transition:width .45s cubic-bezier(.2,.9,.3,1);
+}
+.score-progress>i:after{
+  content:"";position:absolute;right:0;top:50%;width:13px;height:13px;
+  transform:translateY(-50%) rotate(45deg);
+  background:#dff5d8;border:2px solid var(--ac-leaf-d);border-radius:3px 9px 3px 9px;
+}
+.miss-dots .dot,.miss-dot{border-radius:50%}
+/* thrower speech bubble */
 .thrower-box{
-  position:relative;
-  background:#fffdf6;border:2px solid var(--ac-line);border-radius:20px;
-  box-shadow:0 3px 0 rgba(200,155,109,.25);
+  position:relative;background:var(--ac-cream);border:2.5px solid var(--ac-line);
+  border-radius:24px;box-shadow:0 4px 0 rgba(200,155,109,.3);padding:14px 16px;
 }
 .thrower-box:after{
-  content:"";position:absolute;left:34px;bottom:-11px;
-  border:6px solid transparent;border-top:7px solid var(--ac-line);
-  border-bottom:0;
+  content:"";position:absolute;left:38px;bottom:-13px;
+  border:7px solid transparent;border-top:8px solid var(--ac-line);border-bottom:0;
 }
 .win{
-  background:linear-gradient(135deg,#6fce7f,#358546 75%);
-  border-color:#2c6e3a;box-shadow:0 6px 0 #256032,0 16px 30px rgba(53,133,70,.3);
+  background:linear-gradient(135deg,#6fce7f,#358546 75%);color:#fff;
+  border:2.5px solid var(--ac-leaf-dd);border-radius:26px;
+  box-shadow:0 6px 0 #256032,0 16px 30px rgba(53,133,70,.3);
+  font-weight:900;font-size:20px;padding:16px;
 }
-.member-results-title{background:#43a854!important;box-shadow:0 2px 0 rgba(44,110,58,.4)}
+/* home */
 .hero{
+  position:relative;overflow:hidden;border-radius:32px;padding:22px 16px 18px;margin:2px 0 16px;
   background:
-    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 52%),
+    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.4) 0%, rgba(255,255,255,0) 52%),
     linear-gradient(165deg,#8fd8f2 0%,#6fce7f 55%,#43a854 100%);
-  border:2px solid #358546;
+  border:2.5px solid var(--ac-leaf-dd);
   box-shadow:0 6px 0 #2c6e3a,0 18px 34px rgba(63,153,80,.3);
+  text-align:center;animation:heroIn .5s cubic-bezier(.2,.9,.3,1) both;
 }
-.hero:after{background:linear-gradient(90deg,#c89b6d,#f2d38a 45%,#c89b6d)}
-.hero-tagline{color:#fffdf6;text-shadow:0 1px 3px rgba(44,110,58,.35)}
-.hero-chips span{background:rgba(255,253,246,.28);border-color:rgba(255,253,246,.5);color:#fffdf6}
-.hero-leaf{position:absolute;width:34px;height:34px;pointer-events:none;opacity:.95}
-.hero-leaf.leaf-a{left:14px;top:12px;animation:leafFloat 3.6s ease-in-out infinite}
-.hero-leaf.leaf-b{right:16px;top:34px;width:26px;height:26px;animation:leafFloat 4.4s ease-in-out infinite reverse}
-@keyframes leafFloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-7px) rotate(5deg)}}
-.home-link-section:before{background:linear-gradient(180deg,#6fce7f,#43a854)}
-.home-section-icon{
-  background:linear-gradient(180deg,#fffdf6,#f3ecd7)!important;
-  border-color:#e3d3ac!important;
-  box-shadow:0 3px 8px rgba(120,100,60,.12),inset 0 1px 0 #fff!important;
-}
-body.home-screen .home-play{background:linear-gradient(180deg,#fffdf6,#f8f1dc);border-color:#e3d3ac}
-@media (prefers-reduced-motion: reduce){.hero-leaf{animation:none}}
-
-
-/* v34.5 AC-main finishing: leaf confetti + cozy headings */
-.step-title{display:flex;align-items:center;gap:8px}
-.step-title:before{
-  content:"";width:16px;height:16px;flex:0 0 auto;
-  background:#58b368;border-radius:2px 12px 2px 12px;transform:rotate(-8deg);
-  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
-}
-
-/* ============================================================
-   v35 full deformed redesign — one illustration language
-   ============================================================ */
-.logo-svg{width:min(92%,370px);height:auto;display:block;margin:0 auto}
-.logo-word{
-  font-size:44px;font-weight:900;letter-spacing:.06em;
-  fill:#fffdf6;stroke:#2c6e3a;stroke-width:7;paint-order:stroke;
-  stroke-linejoin:round;
-}
-.logo-sub{
-  font-size:21px;font-weight:900;letter-spacing:.42em;
-  fill:#ffe9a8;stroke:#2c6e3a;stroke-width:5;paint-order:stroke;
-  stroke-linejoin:round;
-}
+@keyframes heroIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#c89b6d,#f2d38a 45%,#c89b6d)}
+.logo-svg{width:min(94%,390px);height:auto;display:block;margin:0 auto}
+.logo-word{font-size:37px;font-weight:900;letter-spacing:.05em;fill:#fff8e7;stroke:#6b4a26;stroke-width:6;paint-order:stroke;stroke-linejoin:round}
+.logo-sub{font-size:16px;font-weight:900;letter-spacing:.4em;fill:#ffe9a8;stroke:#6b4a26;stroke-width:4.5;paint-order:stroke;stroke-linejoin:round}
 #appTitle.molkky-logo-svg{line-height:0;margin:0 auto}
+.hero-tagline{margin-top:9px;color:#fffdf6;font-size:13px;font-weight:800;letter-spacing:.12em;text-shadow:0 1px 3px rgba(44,110,58,.4)}
+.hero-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:12px}
+.hero-chips span{
+  font-size:11.5px;font-weight:800;color:#fffdf6;background:rgba(255,253,246,.25);
+  border:1.5px solid rgba(255,253,246,.5);padding:5px 12px;border-radius:16px 16px 16px 5px;
+}
+.title-row.non-home .hero,body:has(#setup.hidden) .hero{display:none!important}
+.home-section{margin-bottom:14px}
+.home-section-icon{
+  border-radius:20px!important;background:linear-gradient(180deg,#fffdf6,#f3ecd7)!important;
+  border:2px solid #e3d3ac!important;box-shadow:0 3px 0 #d8c491!important;overflow:hidden;
+}
 .home-section-icon svg{width:100%;height:100%;display:block}
-.card{
-  border-radius:28px;
-  box-shadow:0 3px 0 rgba(200,155,109,.22),0 16px 30px rgba(120,100,60,.12),inset 0 0 0 2px #fffdf6;
-  position:relative;
-}
-.card:after{
-  content:"";position:absolute;inset:7px;border-radius:22px;pointer-events:none;
-  border:2px dashed rgba(200,155,109,.28);
-}
-.home-section-icon{border-radius:20px!important}
-.team-btn{border-radius:20px!important}
-.keypad button{border-radius:50%!important;aspect-ratio:1;padding:0!important;display:flex;align-items:center;justify-content:center}
-.keypad button.score-selected{transform:scale(1.12)}
-.player{border-radius:26px;overflow:hidden}
-#players .player .name{border-radius:14px 14px 14px 4px}
-.score-progress{position:relative;overflow:visible}
-.score-progress>i{position:relative}
-.score-progress>i:after{
-  content:"";position:absolute;right:-3px;top:50%;width:14px;height:14px;
-  transform:translateY(-50%) rotate(45deg);
-  background:#fbe7c3;border:2px solid #b9834f;border-radius:3px 9px 3px 9px;
-}
-.thrower-box{border-radius:22px}
-.win{border-radius:26px}
-body:after{
-  content:"";position:fixed;left:0;right:0;bottom:0;height:26px;pointer-events:none;z-index:1;
-  background:
-    radial-gradient(circle at 12px -4px, transparent 13px, rgba(88,179,104,.20) 14px);
-  background-size:26px 26px;
-}
-.hero{border-radius:30px}
-.hero-chips span{border-radius:16px 16px 16px 5px}
-.home-chevron{border-radius:14px 14px 14px 5px!important}
-button{transition:transform .08s ease, box-shadow .08s ease}
-
-/* v35.1 fixes: text wrap, badge overlap, history label, round keys */
+.home-link-main{display:flex;align-items:center;gap:12px;min-width:0}
 .home-link-main>div{flex:1;min-width:0}
-.home-link-title{white-space:nowrap}
+.home-link-title{font-weight:900;white-space:nowrap}
 .home-link-main .small{word-break:keep-all;overflow-wrap:anywhere;line-height:1.45}
-.wrap{padding-bottom:70px}
-#appVersionBadge{opacity:.88;backdrop-filter:blur(2px)}
+.home-link-section{position:relative;overflow:hidden}
+.home-link-section:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,#6fce7f,#43a854)}
+.home-chevron{border-radius:14px 14px 14px 5px!important;background:#f3ecd7!important;border:2px solid #e3d3ac;color:#6b5836}
+body.home-screen .home-play{background:linear-gradient(180deg,#fffdf6,#f8f1dc)}
+/* history & result */
+.history{font-variant-numeric:tabular-nums}
 .history-turn{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.3}
 .history-turn-no{white-space:normal!important}
-.keypad button{width:100%!important;aspect-ratio:1/1;height:auto!important;min-height:54px}
+.member-results-title{
+  display:inline-block!important;background:#43a854!important;color:#fff!important;
+  -webkit-text-fill-color:#fff!important;padding:4px 12px;border-radius:999px;
+  font-weight:900;font-size:13px;margin:8px 0 6px;box-shadow:0 2px 0 rgba(44,110,58,.4);
+}
+#appVersionBadge{opacity:.88;backdrop-filter:blur(2px)}
+input,select,textarea{border-radius:16px!important;border:2px solid var(--ac-line)!important;background:#fffdf6!important}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(111,206,127,.45);border-color:var(--ac-leaf)!important}
+@media (prefers-reduced-motion: reduce){
+  .hero{animation:none}.score-pop{animation:none}
+  #players .player.active::before{animation:none}
+  .score-progress>i{transition:none}
+}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -4845,30 +4584,44 @@ button{transition:transform .08s ease, box-shadow .08s ease}
         <text x="134" y="76" font-size="13" opacity=".16">7</text>
       </g>
     </svg>
-    <h1 id="appTitle" class="molkky-logo-svg"><svg class="logo-svg" viewBox="0 0 380 132" role="img" aria-label="MOLKKY SCORE+">
-  <g>
-    <g transform="translate(150,6) rotate(-7)">
-      <path d="M-13 46 L-10 8 Q0 2 10 8 L13 46 Q0 51 -13 46Z" fill="#f3d9ae" stroke="#b9834f" stroke-width="3"/>
-      <text x="0" y="30" text-anchor="middle" font-size="17" font-weight="900" fill="#8a5a2b">7</text>
+    <h1 id="appTitle" class="molkky-logo-svg"><svg class="logo-svg" viewBox="0 0 400 168" role="img" aria-label="MOLKKY SCORE+">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9a05b"/><stop offset=".5" stop-color="#c98a45"/><stop offset="1" stop-color="#b5762f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="158" rx="150" ry="8" fill="#3f9950" opacity=".35"/>
+  <g transform="translate(200,4)">
+    <g transform="translate(-52,18) rotate(-8)">
+      <path d="M-13 46 L-10 8 Q0 2 10 8 L13 46 Q0 51 -13 46Z" fill="#f3d9ae" stroke="#a06a34" stroke-width="3"/>
+      <text x="0" y="30" text-anchor="middle" font-size="16" font-weight="900" fill="#8a5a2b">7</text>
       <circle cx="-4.5" cy="38" r="1.7" fill="#5a3d1e"/><circle cx="4.5" cy="38" r="1.7" fill="#5a3d1e"/>
       <path d="M-3 42 Q0 44.5 3 42" stroke="#5a3d1e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
     </g>
-    <g transform="translate(190,0)">
-      <path d="M-15 52 L-11 9 Q0 2 11 9 L15 52 Q0 58 -15 52Z" fill="#fbe7c3" stroke="#b9834f" stroke-width="3"/>
-      <text x="0" y="34" text-anchor="middle" font-size="19" font-weight="900" fill="#8a5a2b">8</text>
+    <g transform="translate(0,10)">
+      <path d="M-15 52 L-11 9 Q0 2 11 9 L15 52 Q0 58 -15 52Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/>
+      <text x="0" y="34" text-anchor="middle" font-size="18" font-weight="900" fill="#8a5a2b">8</text>
       <circle cx="-5" cy="43" r="1.9" fill="#5a3d1e"/><circle cx="5" cy="43" r="1.9" fill="#5a3d1e"/>
       <path d="M-3.5 47.5 Q0 50.5 3.5 47.5" stroke="#5a3d1e" stroke-width="2" fill="none" stroke-linecap="round"/>
-      <circle cx="-9" cy="46" r="2.6" fill="#ffb3a0" opacity=".8"/><circle cx="9" cy="46" r="2.6" fill="#ffb3a0" opacity=".8"/>
+      <circle cx="-9" cy="46" r="2.6" fill="#ffb3a0" opacity=".85"/><circle cx="9" cy="46" r="2.6" fill="#ffb3a0" opacity=".85"/>
     </g>
-    <g transform="translate(230,6) rotate(7)">
-      <path d="M-13 46 L-10 8 Q0 2 10 8 L13 46 Q0 51 -13 46Z" fill="#f3d9ae" stroke="#b9834f" stroke-width="3"/>
-      <text x="0" y="30" text-anchor="middle" font-size="17" font-weight="900" fill="#8a5a2b">9</text>
+    <g transform="translate(52,18) rotate(8)">
+      <path d="M-13 46 L-10 8 Q0 2 10 8 L13 46 Q0 51 -13 46Z" fill="#f3d9ae" stroke="#a06a34" stroke-width="3"/>
+      <text x="0" y="30" text-anchor="middle" font-size="16" font-weight="900" fill="#8a5a2b">9</text>
       <circle cx="-4.5" cy="38" r="1.7" fill="#5a3d1e"/><circle cx="4.5" cy="38" r="1.7" fill="#5a3d1e"/>
       <path d="M-3 42 Q0 44.5 3 42" stroke="#5a3d1e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
     </g>
   </g>
-  <text x="190" y="98" text-anchor="middle" class="logo-word">MOLKKY</text>
-  <text x="190" y="124" text-anchor="middle" class="logo-sub">SCORE+</text>
+  <g>
+    <rect x="52" y="66" width="296" height="78" rx="18" fill="url(#wood)" stroke="#8a5a2b" stroke-width="4"/>
+    <path d="M66 88 q60-6 120 0M214 122 q60 6 120 0" stroke="#a06a34" stroke-width="2.4" fill="none" opacity=".55" stroke-linecap="round"/>
+    <circle cx="70" cy="84" r="4" fill="#8a5a2b"/><circle cx="330" cy="84" r="4" fill="#8a5a2b"/>
+    <circle cx="70" cy="126" r="4" fill="#8a5a2b"/><circle cx="330" cy="126" r="4" fill="#8a5a2b"/>
+    <text x="200" y="108" text-anchor="middle" class="logo-word">MOLKKY</text>
+    <text x="200" y="132" text-anchor="middle" class="logo-sub">SCORE+</text>
+  </g>
+  <path d="M40 74 C30 62 20 58 10 60 C14 72 24 79 36 80Z" fill="#58b368"/>
+  <path d="M360 74 C370 62 380 58 390 60 C386 72 376 79 364 80Z" fill="#58b368"/>
 </svg></h1>
     <div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
     <svg class="hero-leaf leaf-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#bff0c9"/><path d="M10 30C16 22 24 14 32 8" stroke="#7ed491" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
@@ -4884,7 +4637,7 @@ button{transition:transform .08s ease, box-shadow .08s ease}
 <div id="setup">
   <div class="card home-section home-play">
     <div class="home-section-head">
-      <span class="home-section-icon home-art-image clean-menu-art"><svg viewBox="0 0 112 112" aria-hidden="true"><ellipse cx="56" cy="98" rx="46" ry="8" fill="#87b64c" opacity=".55"/><g transform="translate(38,44)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#b9834f" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">7</text></g><g transform="translate(58,38)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#b9834f" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">8</text></g><g transform="translate(78,44)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#b9834f" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">9</text></g><g transform="translate(88,20) rotate(38)"><path d="M-8 26 L-6 5 Q0 1 6 5 L8 26 Q0 29 -8 26Z" fill="#e8a87c" stroke="#b9834f" stroke-width="2.4"/></g><path d="M66 14 q6-4 12-3M62 22 q6-3 11-2" stroke="#7ec8e3" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span>
+      <span class="home-section-icon home-art-image clean-menu-art"><svg viewBox="0 0 112 112" aria-hidden="true"><ellipse cx="56" cy="98" rx="46" ry="8" fill="#87b64c" opacity=".55"/><g transform="translate(36,46)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">7</text></g><g transform="translate(57,40)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">8</text></g><g transform="translate(78,46)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">9</text></g><g transform="translate(86,16) scale(.85)"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#58b368"/><path d="M10 30C16 22 24 14 32 8" stroke="#3f9950" stroke-width="2.4" fill="none" stroke-linecap="round"/></g></svg></span>
       <div>
         <div class="step-title">ゲームスタート</div>
         <p class="small home-section-desc">プレイするチーム数を選んでください。</p>
@@ -4903,7 +4656,7 @@ button{transition:transform .08s ease, box-shadow .08s ease}
 
 <div class="card home-section home-link-section" onclick="openSavedGames()" role="button" tabindex="0">
     <div class="home-link-main">
-      <span class="home-section-icon home-art-image clean-menu-art"><svg viewBox="0 0 112 112" aria-hidden="true"><ellipse cx="56" cy="98" rx="46" ry="8" fill="#87b64c" opacity=".55"/><circle cx="56" cy="54" r="34" fill="#fffdf6" stroke="#b9834f" stroke-width="4"/><circle cx="56" cy="54" r="27" fill="none" stroke="#f0dfba" stroke-width="2.5" stroke-dasharray="3 5"/><path d="M56 38 V54 L68 62" stroke="#58b368" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="54" r="4" fill="#f5a623"/><g transform="translate(88,66) scale(.8)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#b9834f" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">5</text></g></svg></span>
+      <span class="home-section-icon home-art-image clean-menu-art"><svg viewBox="0 0 112 112" aria-hidden="true"><ellipse cx="56" cy="98" rx="46" ry="8" fill="#87b64c" opacity=".55"/><circle cx="56" cy="54" r="35" fill="#c98a45" stroke="#8a5a2b" stroke-width="4"/><circle cx="56" cy="54" r="27" fill="#fff8e7"/><circle cx="56" cy="54" r="27" fill="none" stroke="#e3d3ac" stroke-width="2.5" stroke-dasharray="3 5"/><path d="M56 38 V54 L68 62" stroke="#58b368" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="54" r="4" fill="#f5a623"/><circle cx="56" cy="24" r="3" fill="#8a5a2b"/><circle cx="56" cy="84" r="3" fill="#8a5a2b"/><circle cx="26" cy="54" r="3" fill="#8a5a2b"/><circle cx="86" cy="54" r="3" fill="#8a5a2b"/></svg></span>
       <div>
         <div class="home-link-title">ゲームの履歴を見る</div>
         <div class="small">保存したセット結果・参加者・個人成績を見る</div>
@@ -4914,7 +4667,7 @@ button{transition:transform .08s ease, box-shadow .08s ease}
 
   <div class="card home-section home-link-section" onclick="openRules()" role="button" tabindex="0">
     <div class="home-link-main">
-      <span class="home-section-icon home-art-image clean-menu-art"><svg viewBox="0 0 112 112" aria-hidden="true"><ellipse cx="56" cy="98" rx="46" ry="8" fill="#87b64c" opacity=".55"/><path d="M56 30 C44 22 30 20 18 24 V84 C30 80 44 82 56 90 C68 82 82 80 94 84 V24 C82 20 68 22 56 30Z" fill="#fffdf6" stroke="#b9834f" stroke-width="3.5" stroke-linejoin="round"/><path d="M56 30 V90" stroke="#e3d3ac" stroke-width="3"/><path d="M26 38 q10-3 20 1M26 50 q10-3 20 1M66 39 q10-4 20-1M66 51 q10-4 20-1" stroke="#a8c69f" stroke-width="3.4" fill="none" stroke-linecap="round"/><g transform="translate(56,58) scale(.75)"><path d="M-11 34 L-8 6 Q0 1 8 6 L11 34 Q0 38 -11 34Z" fill="#fbe7c3" stroke="#b9834f" stroke-width="2.6"/><text x="0" y="24" text-anchor="middle" font-size="13" font-weight="900" fill="#8a5a2b">50</text></g></svg></span>
+      <span class="home-section-icon home-art-image clean-menu-art"><svg viewBox="0 0 112 112" aria-hidden="true"><ellipse cx="56" cy="98" rx="46" ry="8" fill="#87b64c" opacity=".55"/><path d="M56 30 C44 22 30 20 18 24 V84 C30 80 44 82 56 90 C68 82 82 80 94 84 V24 C82 20 68 22 56 30Z" fill="#fff8e7" stroke="#8a5a2b" stroke-width="3.5" stroke-linejoin="round"/><path d="M56 30 V90" stroke="#e3d3ac" stroke-width="3"/><path d="M26 38 q10-3 20 1M26 50 q10-3 20 1M66 39 q10-4 20-1M66 51 q10-4 20-1" stroke="#a8c69f" stroke-width="3.4" fill="none" stroke-linecap="round"/><g transform="translate(74,14) scale(.8)"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#58b368"/><path d="M10 30C16 22 24 14 32 8" stroke="#3f9950" stroke-width="2.4" fill="none" stroke-linecap="round"/></g></svg></span>
       <div>
         <div class="home-link-title">モルック ルールブック</div>
         <div class="small">得点方法や勝敗など基本ルールを確認する</div>
@@ -6383,7 +6136,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v35.1</div>
+<div id="appVersionBadge">Web v36.0</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
