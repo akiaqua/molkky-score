@@ -5357,6 +5357,47 @@ input::placeholder{color:#b3a284}
     linear-gradient(180deg,#f5a04e,#f08f33);
 }
 .home-section-desc,.step-desc,.step-description{font-size:14px!important;text-wrap:balance}
+
+/* v37.7 white button text, distinct step titles, pale wood keys */
+.step-title{
+  background:#fff8e7!important;color:#1f6b2a!important;
+  border:2px solid #bfe3b4;border-radius:999px;
+  box-shadow:0 2px 6px rgba(47,143,46,.12);
+  text-shadow:none;padding:7px 16px 7px 30px;position:relative;
+}
+.step-title:before{
+  content:"";display:block;position:absolute;left:12px;top:50%;transform:translateY(-50%);
+  width:11px;height:11px;border-radius:0 50% 0 50%;background:#57b84a;
+}
+#setup .team-btn,.team-btn{
+  color:#ffffff!important;text-shadow:0 1px 2px rgba(120,64,14,.5);
+}
+#setup .team-btn:not(.selected):not(.active),.team-btn:not(.selected):not(.active){
+  background:
+    radial-gradient(circle at 8px 8px, #6f4520 2.6px, #e8c39e 3.6px, transparent 5px),
+    radial-gradient(circle at calc(100% - 8px) 8px, #6f4520 2.6px, #e8c39e 3.6px, transparent 5px),
+    radial-gradient(circle at 8px calc(100% - 8px), #6f4520 2.6px, #e8c39e 3.6px, transparent 5px),
+    radial-gradient(circle at calc(100% - 8px) calc(100% - 8px), #6f4520 2.6px, #e8c39e 3.6px, transparent 5px),
+    linear-gradient(180deg,rgba(185,106,30,.16),rgba(146,84,24,.26)),
+    url("./wood.webp") center/cover!important;
+}
+#scoreInput .keypad button,.keypad button{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,252,244,.55) 0 36%, rgba(255,252,244,.2) 56%, rgba(255,252,244,0) 74%),
+    repeating-radial-gradient(circle at 50% 50%, rgba(150,100,50,0) 0 24px, rgba(150,100,50,.10) 24px 26px),
+    linear-gradient(180deg,rgba(255,250,238,.52),rgba(255,250,238,.34)),
+    url("./wood.webp") center/cover!important;
+  border-color:#b9834f!important;
+  box-shadow:0 5px 0 #a06a34,0 12px 20px rgba(160,106,52,.22),inset 0 2px 3px rgba(255,255,255,.6),inset 0 -4px 8px rgba(150,100,50,.18)!important;
+}
+.keypad button.score-selected{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,.55) 0 36%, rgba(255,255,255,.18) 56%, rgba(255,255,255,0) 74%),
+    repeating-radial-gradient(circle at 50% 50%, rgba(31,107,42,0) 0 24px, rgba(31,107,42,.12) 24px 26px),
+    linear-gradient(180deg,rgba(255,250,238,.4),rgba(255,250,238,.22)),
+    linear-gradient(180deg,rgba(111,206,74,.34),rgba(47,143,46,.3)),
+    url("./wood.webp") center/cover!important;
+}
 </style>
   <meta name="theme-color" content="#3f9e3a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -7019,7 +7060,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v37.6</div>
+<div id="appVersionBadge">Web v37.7</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
