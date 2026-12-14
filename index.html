@@ -4704,6 +4704,16 @@ body:after{
 .hero-chips span{border-radius:16px 16px 16px 5px}
 .home-chevron{border-radius:14px 14px 14px 5px!important}
 button{transition:transform .08s ease, box-shadow .08s ease}
+
+/* v35.1 fixes: text wrap, badge overlap, history label, round keys */
+.home-link-main>div{flex:1;min-width:0}
+.home-link-title{white-space:nowrap}
+.home-link-main .small{word-break:keep-all;overflow-wrap:anywhere;line-height:1.45}
+.wrap{padding-bottom:70px}
+#appVersionBadge{opacity:.88;backdrop-filter:blur(2px)}
+.history-turn{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.3}
+.history-turn-no{white-space:normal!important}
+.keypad button{width:100%!important;aspect-ratio:1/1;height:auto!important;min-height:54px}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -6373,7 +6383,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v35.0</div>
+<div id="appVersionBadge">Web v35.1</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
