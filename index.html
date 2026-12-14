@@ -5130,6 +5130,44 @@ body{
 /* v37.2 badge clearance */
 #players .player{padding-top:46px!important}
 #players .player.active::before{top:10px;right:12px}
+
+/* v37.3 flat AC hero + calmer stump keys */
+.hero{background:linear-gradient(180deg,#a8e0f5 0%,#7fd0ea 70%,#57b84a 130%);border-color:#2f8fb0;box-shadow:0 6px 0 #2f8fb0,0 16px 30px rgba(61,163,196,.26),inset 0 1px 0 rgba(255,255,255,.6)}
+.hero-scene{position:relative;padding:20px 16px 14px}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%}
+.hero-sign{
+  position:relative;max-width:320px;margin:26px auto 4px;padding:34px 18px 16px;
+  background:
+    radial-gradient(circle at 12px 12px, #6f4520 3px, #e8c39e 4px, transparent 6px),
+    radial-gradient(circle at calc(100% - 12px) 12px, #6f4520 3px, #e8c39e 4px, transparent 6px),
+    radial-gradient(circle at 12px calc(100% - 12px), #6f4520 3px, #e8c39e 4px, transparent 6px),
+    radial-gradient(circle at calc(100% - 12px) calc(100% - 12px), #6f4520 3px, #e8c39e 4px, transparent 6px),
+    linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0) 40%,rgba(120,64,14,.14)),
+    url("./wood.webp") center/cover;
+  border:3px solid #7a430c;border-radius:18px;
+  box-shadow:0 5px 0 #7a430c,0 14px 26px rgba(120,64,14,.28),inset 0 0 0 3px rgba(255,248,231,.3),inset 0 2px 0 rgba(255,255,255,.45);
+}
+.hero-pins-row{position:absolute;left:0;right:0;top:-30px;display:flex;justify-content:center;gap:14px}
+.hero-pin{width:34px;height:auto;filter:drop-shadow(0 3px 2px rgba(90,60,20,.3))}
+.hero-pin.p1{transform:rotate(-6deg) translateY(3px)}
+.hero-pin.p3{transform:rotate(6deg) translateY(3px)}
+.hero-title{
+  font-weight:800;font-size:40px;line-height:1.02;letter-spacing:.04em;color:#fff8e7;text-align:center;
+  text-shadow:0 2px 0 rgba(120,64,14,.55),0 3px 6px rgba(120,64,14,.3);
+}
+.hero-title span{display:block;font-size:21px;letter-spacing:.34em;margin-top:3px;color:#ffe9a8}
+#scoreInput .keypad button,.keypad button{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,248,231,.62) 0 36%, rgba(255,248,231,.18) 54%, rgba(255,248,231,0) 72%),
+    url("./stump.webp") center/cover!important;
+  font-size:26px;font-weight:800;
+}
+.keypad button.score-selected{
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,.55) 0 36%, rgba(255,255,255,.15) 54%, rgba(255,255,255,0) 72%),
+    linear-gradient(180deg,rgba(111,206,74,.4),rgba(47,143,46,.35)),
+    url("./stump.webp") center/cover!important;
+}
 </style>
   <meta name="theme-color" content="#0b4a38">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -5264,7 +5302,24 @@ body{
         <text x="134" y="76" font-size="13" opacity=".16">7</text>
       </g>
     </svg>
-    <h1 id="appTitle" class="molkky-logo-svg"><img class="hero-img" src="./hero.webp" alt="MOLKKY SCORE+"></h1>
+    <h1 id="appTitle" class="molkky-logo-svg"><div class="hero-scene" aria-hidden="true">
+  <svg class="hero-bg" viewBox="0 0 400 210" preserveAspectRatio="xMidYMax slice">
+    <ellipse cx="70" cy="38" rx="46" ry="16" fill="#ffffff" opacity=".92"/>
+    <ellipse cx="104" cy="30" rx="30" ry="13" fill="#ffffff" opacity=".92"/>
+    <ellipse cx="330" cy="30" rx="42" ry="15" fill="#ffffff" opacity=".9"/>
+    <ellipse cx="302" cy="38" rx="26" ry="11" fill="#ffffff" opacity=".9"/>
+    <circle cx="356" cy="34" r="15" fill="#ffd93b"/>
+    <path d="M0 210 L0 168 Q100 148 200 162 Q300 176 400 158 L400 210Z" fill="#57b84a"/>
+    <path d="M0 210 L0 186 Q120 172 240 182 Q330 190 400 180 L400 210Z" fill="#3f9e3a"/>
+    <g fill="#1f6b2a"><path d="M18 176 L34 138 L50 176Z"/><path d="M24 156 L34 132 L44 156Z" fill="#2f8f2e"/></g>
+    <g fill="#1f6b2a"><path d="M350 176 L366 138 L382 176Z"/><path d="M356 156 L366 132 L376 156Z" fill="#2f8f2e"/></g>
+    <g fill="#2f8f2e"><path d="M58 188 L68 164 L78 188Z"/><path d="M322 188 L332 164 L342 188Z"/></g>
+  </svg>
+  <div class="hero-sign">
+    <div class="hero-pins-row"><svg class="hero-pin p1" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">7</text></svg><svg class="hero-pin p2" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">10</text></svg><svg class="hero-pin p3" viewBox="0 0 44 64" aria-hidden="true"><path d="M10 58 L14 14 Q22 6 30 14 L34 58 Q22 63 10 58Z" fill="#fbe7c3" stroke="#a06a34" stroke-width="3"/><path d="M14 14 Q22 20 30 14" stroke="#d9b078" stroke-width="2.4" fill="none"/><text x="22" y="42" text-anchor="middle" font-size="17" font-weight="800" fill="#8a5a2b">3</text></svg></div>
+    <div class="hero-title">MOLKKY<span>SCORE+</span></div>
+  </div>
+</div></h1>
     <span class="hero-cloud" aria-hidden="true"></span><div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
     <svg class="hero-leaf leaf-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#bff0c9"/><path d="M10 30C16 22 24 14 32 8" stroke="#7ed491" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
     <svg class="hero-leaf leaf-b" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#ffe3a3"/><path d="M10 30C16 22 24 14 32 8" stroke="#f2c96b" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
@@ -6775,7 +6830,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v37.2</div>
+<div id="appVersionBadge">Web v37.3</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
