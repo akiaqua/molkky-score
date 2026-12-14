@@ -4542,6 +4542,93 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(111,206,127,.45);
   background:linear-gradient(180deg,#7ddb8d,#43a854 78%);color:#fff;border-color:#2c6e3a;
   box-shadow:0 5px 0 #2c6e3a,0 12px 22px rgba(63,153,80,.28),inset 0 1px 0 rgba(255,255,255,.55);
 }
+
+/* v36.5 rich detail pass */
+body{
+  background:
+    radial-gradient(120% 60% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 55%),
+    radial-gradient(rgba(88,179,104,.08) 1.4px, transparent 1.5px),
+    repeating-linear-gradient(60deg, rgba(88,179,104,.025) 0 14px, transparent 14px 28px),
+    linear-gradient(180deg,#fdf6e3 0%,#f7efdb 45%,#eef3d8 100%);
+  background-size:auto,26px 26px,auto,auto;
+}
+.card{
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(255,255,255,.85), rgba(255,255,255,0) 55%),
+    repeating-linear-gradient(0deg, rgba(200,155,109,.03) 0 3px, transparent 3px 6px),
+    #fffdf6;
+}
+.home-section .step-title{font-size:17px}
+.home-section-icon{position:relative}
+.home-section-icon:after{
+  content:"";position:absolute;right:5px;top:5px;width:13px;height:13px;
+  background:#58b368;border-radius:2px 10px 2px 10px;transform:rotate(-8deg);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.45);
+}
+.hero:before{
+  content:"";position:absolute;left:-30px;top:8px;width:150px;height:56px;border-radius:999px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.85),rgba(255,255,255,0));
+  filter:blur(2px);pointer-events:none;
+}
+.hero .hero-cloud{
+  position:absolute;right:-24px;top:16px;width:130px;height:48px;border-radius:999px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.8),rgba(255,255,255,0));
+  filter:blur(2px);pointer-events:none;
+}
+.player{
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(255,255,255,.9), rgba(255,255,255,0) 55%),
+    repeating-linear-gradient(0deg, rgba(200,155,109,.03) 0 3px, transparent 3px 6px),
+    #fffdf6;
+}
+#players .player .name{
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 50%),
+    var(--team,#58b368);
+}
+.player .score{text-shadow:0 2px 0 rgba(255,248,231,.9),0 4px 10px rgba(63,153,80,.18)}
+.miss-dot,.miss-dots .dot{
+  background:radial-gradient(circle,#fffdf6 0 30%,#f3d9ae 31% 55%,#e8c39e 56% 100%)!important;
+  border:2px solid #c89b6d!important;
+}
+.miss-dot.on,.miss-dots .dot.on{
+  background:radial-gradient(circle,#fff 0 22%,#ffb3a0 23% 48%,#ff7e66 49% 100%)!important;
+  border-color:#e05a41!important;
+}
+.thrower-box{
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(255,255,255,.9), rgba(255,255,255,0) 55%),
+    linear-gradient(180deg,#fff8e7,#f7efdb);
+}
+.win{position:relative;overflow:hidden}
+.win:before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(3px 3px at 12% 30%, #fff8c9 50%, transparent 51%),
+    radial-gradient(2.5px 2.5px at 84% 24%, #fff8c9 50%, transparent 51%),
+    radial-gradient(2px 2px at 68% 70%, #ffffff 50%, transparent 51%),
+    radial-gradient(3px 3px at 30% 76%, #ffffff 50%, transparent 51%),
+    radial-gradient(2px 2px at 48% 18%, #fff8c9 50%, transparent 51%);
+  animation:sparkleTwinkle 1.6s ease-in-out infinite alternate;
+}
+@keyframes sparkleTwinkle{from{opacity:.45}to{opacity:1}}
+.history-row,.throw-history-row{border-radius:14px}
+.history-row:nth-child(even),.throw-history-row:nth-child(even){background:rgba(88,179,104,.06)}
+.result-member,.member-result{
+  background:linear-gradient(180deg,#fffef9,#f8f1dc)!important;
+  border:2px solid #e3d3ac!important;border-radius:18px!important;
+  box-shadow:0 3px 0 rgba(200,155,109,.3),inset 0 1px 0 #fff;
+}
+.rules-section,.rule-card{
+  background:linear-gradient(180deg,#fffef9,#f8f1dc);
+  border:2px solid #e3d3ac;border-radius:20px;
+  box-shadow:0 3px 0 rgba(200,155,109,.25),inset 0 1px 0 #fff;
+}
+.miss-btn{
+  background:radial-gradient(circle at 35% 28%,#ffc4b3,#ff7e66 72%,#f0503f)!important;
+  box-shadow:0 5px 0 #c04a34,0 12px 20px rgba(240,80,63,.25),inset 0 1px 0 rgba(255,255,255,.6)!important;
+}
+@media (prefers-reduced-motion: reduce){.win:before{animation:none}}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -4712,7 +4799,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(111,206,127,.45);
   <path d="M40 74 C30 62 20 58 10 60 C14 72 24 79 36 80Z" fill="#58b368"/>
   <path d="M360 74 C370 62 380 58 390 60 C386 72 376 79 364 80Z" fill="#58b368"/>
 </svg></h1>
-    <div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
+    <span class="hero-cloud" aria-hidden="true"></span><div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
     <svg class="hero-leaf leaf-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#bff0c9"/><path d="M10 30C16 22 24 14 32 8" stroke="#7ed491" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
     <svg class="hero-leaf leaf-b" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#ffe3a3"/><path d="M10 30C16 22 24 14 32 8" stroke="#f2c96b" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
   </div>
@@ -6222,7 +6309,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v36.4</div>
+<div id="appVersionBadge">Web v36.5</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
