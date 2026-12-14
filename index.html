@@ -4645,114 +4645,14 @@ body{
 body.home-screen .home-play{background:linear-gradient(180deg,#fffdf6,#f8f1dc);border-color:#e3d3ac}
 @media (prefers-reduced-motion: reduce){.hero-leaf{animation:none}}
 
-/* ============================================================
-   v34.4 Pokemon-like — bold, bright, energetic
-   ============================================================ */
-:root{
-  --pk-red:#ee3e38; --pk-red-d:#c22e28; --pk-yellow:#ffcb05;
-  --pk-blue:#2a75bb; --pk-navy:#21386e; --pk-ink:#23263a;
-  --pk-grass:#78c850; --pk-cream:#fffdf4;
+
+/* v34.5 AC-main finishing: leaf confetti + cozy headings */
+.step-title{display:flex;align-items:center;gap:8px}
+.step-title:before{
+  content:"";width:16px;height:16px;flex:0 0 auto;
+  background:#58b368;border-radius:2px 12px 2px 12px;transform:rotate(-8deg);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
 }
-body{
-  background:
-    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
-    radial-gradient(rgba(42,117,187,.06) 1.3px, transparent 1.4px),
-    linear-gradient(180deg,#eaf6ff 0%,#fdf6d8 52%,#e9f7d9 100%);
-  background-size:auto,24px 24px,auto;
-  color:var(--pk-ink);
-}
-.card{
-  background:#fff;border:3px solid var(--pk-navy);border-radius:22px;
-  box-shadow:0 5px 0 rgba(33,56,110,.9),0 16px 28px rgba(33,56,110,.12);
-}
-.step-title{color:var(--pk-navy);letter-spacing:.04em}
-.small{color:#5a6480}
-.primary{
-  background:linear-gradient(180deg,#ff6a5e,#ee3e38);
-  border:3px solid var(--pk-navy);
-  box-shadow:0 5px 0 var(--pk-navy);
-  color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.18);
-}
-.primary:active{transform:translateY(4px);box-shadow:0 1px 0 var(--pk-navy)}
-.secondary{
-  background:linear-gradient(180deg,#ffffff,#eef3ff);
-  border:3px solid var(--pk-navy);box-shadow:0 4px 0 var(--pk-navy);color:var(--pk-navy);
-}
-.secondary:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)}
-.team-btn{
-  background:linear-gradient(180deg,#ffffff,#fff6d8);
-  border:3px solid var(--pk-navy);box-shadow:0 4px 0 var(--pk-navy);color:var(--pk-navy);
-}
-.team-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)}
-.keypad button{
-  background:linear-gradient(180deg,#ffffff,#eef3ff);
-  border:3px solid var(--pk-navy);box-shadow:0 4px 0 var(--pk-navy);
-  color:var(--pk-navy);border-radius:16px;
-}
-.keypad button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)}
-.keypad button.score-selected{
-  background:linear-gradient(180deg,#ffe14d,#ffcb05);
-  border-color:var(--pk-navy);color:#5c4a00;
-  box-shadow:0 4px 0 var(--pk-navy),0 0 0 4px rgba(255,203,5,.4);
-}
-.miss-btn{
-  background:linear-gradient(180deg,#ff6a5e,#ee3e38)!important;
-  border:3px solid var(--pk-navy)!important;box-shadow:0 4px 0 var(--pk-navy)!important;
-}
-.miss-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)!important}
-.player{background:#fff;border:3px solid var(--pk-navy)}
-#players .player:nth-child(1){--team:#ee3e38}
-#players .player:nth-child(2){--team:#2a75bb}
-#players .player:nth-child(3){--team:#f5a623}
-#players .player:nth-child(4){--team:#58b368}
-#players .player .name{box-shadow:0 3px 0 rgba(33,56,110,.85);border:2px solid var(--pk-navy)}
-#players .player.active{
-  border-color:var(--pk-navy)!important;
-  box-shadow:0 5px 0 var(--pk-navy),0 0 0 5px color-mix(in srgb, var(--team,#ee3e38) 30%, transparent)!important;
-}
-#players .player.active::before{background:var(--team,#ee3e38);border:2px solid var(--pk-navy)}
-.score-progress{background:#e8ecf7;border:2px solid var(--pk-navy);height:14px}
-.score-progress>i{background:linear-gradient(90deg,#78c850,#a8e063 60%,#ffcb05)}
-.thrower-box{
-  background:#fff;border:3px solid var(--pk-navy);border-radius:16px;
-  box-shadow:0 4px 0 var(--pk-navy),inset 0 0 0 3px #dbe4f7;
-}
-.thrower-box:after{display:none}
-.win{
-  background:linear-gradient(135deg,#ff6a5e,#c22e28 75%);
-  border:3px solid var(--pk-navy);
-  box-shadow:0 6px 0 var(--pk-navy),0 16px 30px rgba(238,62,56,.3);
-}
-.member-results-title{background:var(--pk-blue)!important;border:2px solid var(--pk-navy);box-shadow:0 3px 0 var(--pk-navy)}
-.hero{
-  background:
-    radial-gradient(90px 90px at 86% 18%, rgba(255,203,5,.85) 0 58%, rgba(255,203,5,0) 62%),
-    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.4) 0%, rgba(255,255,255,0) 52%),
-    linear-gradient(165deg,#5db9f2 0%,#7ed491 55%,#58b368 100%);
-  border:3px solid var(--pk-navy);
-  box-shadow:0 6px 0 var(--pk-navy),0 18px 34px rgba(42,117,187,.3);
-}
-.hero:after{background:linear-gradient(90deg,#ee3e38 0 33%,#fff 33% 66%,#2a75bb 66% 100%);height:6px}
-.hero-tagline{color:#fff;text-shadow:0 2px 0 rgba(33,56,110,.45);font-weight:900}
-.hero-chips span{background:rgba(255,255,255,.85);border:2px solid var(--pk-navy);color:var(--pk-navy);box-shadow:0 3px 0 var(--pk-navy)}
-.pokeball{
-  position:absolute;width:46px;height:46px;border-radius:50%;
-  background:linear-gradient(180deg,#ee3e38 0 45%,#23263a 45% 55%,#ffffff 55% 100%);
-  border:3px solid #23263a;pointer-events:none;
-  box-shadow:0 4px 10px rgba(33,56,110,.3);
-}
-.pokeball:after{
-  content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;
-  background:#fff;border:3px solid #23263a;border-radius:50%;
-  transform:translate(-50%,-50%);
-}
-.pokeball.pb-a{left:14px;top:14px;animation:pbFloat 3.2s ease-in-out infinite}
-.pokeball.pb-b{right:52px;bottom:20px;width:32px;height:32px;animation:pbFloat 4s ease-in-out infinite reverse}
-@keyframes pbFloat{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-7px) rotate(6deg)}}
-.home-link-section:before{background:linear-gradient(180deg,#ffcb05,#ee3e38)}
-.home-section-icon{border:2.5px solid var(--pk-navy)!important;box-shadow:0 3px 0 var(--pk-navy)!important;background:#fff!important}
-body.home-screen .home-play{background:linear-gradient(180deg,#ffffff,#fff6d8)}
-@media (prefers-reduced-motion: reduce){.pokeball{animation:none}}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -4886,8 +4786,8 @@ body.home-screen .home-play{background:linear-gradient(180deg,#ffffff,#fff6d8)}
     </svg>
     <h1 id="appTitle" class="molkky-logo-image"><img src="./logo.webp" alt="MOLKKY SCORE"></h1>
     <div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
-    <span class="pokeball pb-a" aria-hidden="true"></span>
-    <span class="pokeball pb-b" aria-hidden="true"></span>
+    <svg class="hero-leaf leaf-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#bff0c9"/><path d="M10 30C16 22 24 14 32 8" stroke="#7ed491" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+    <svg class="hero-leaf leaf-b" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#ffe3a3"/><path d="M10 30C16 22 24 14 32 8" stroke="#f2c96b" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
     <div class="hero-chips" aria-hidden="true">
       <span>50点ぴったりで勝利</span><span>バースト判定</span><span>個人成績グラフ</span>
     </div>
@@ -6398,7 +6298,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v34.4</div>
+<div id="appVersionBadge">Web v34.5</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
