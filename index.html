@@ -4975,6 +4975,29 @@ input:focus,select:focus,textarea:focus{outline-color:rgba(63,158,58,.45);border
     radial-gradient(circle at 38% 30%, rgba(255,255,255,.5), rgba(255,255,255,0) 46%),
     repeating-radial-gradient(circle at 50% 50%, #f8e5ba 0 5px, #e3b96f 5px 9px, #f3d9ae 9px 14px, #d9a558 14px 18px)!important;
 }
+
+/* v36.16 team buttons wood (beat #setup rule) */
+#setup .team-btn{
+  background:
+    radial-gradient(circle at 14px 50%, #6f4520 3.2px, #c98a45 4.4px, transparent 6px),
+    radial-gradient(circle at calc(100% - 14px) 50%, #6f4520 3.2px, #c98a45 4.4px, transparent 6px),
+    radial-gradient(ellipse 56px 14px at 38% 44%, rgba(120,64,14,.22), transparent 70%),
+    repeating-linear-gradient(93deg, rgba(120,64,14,.14) 0 2px, transparent 2px 8px),
+    linear-gradient(180deg,#f8e5ba,#f0d29a 70%,#e8c184)!important;
+  border:2.5px solid #b9834f!important;border-radius:22px!important;color:#5f3d1a!important;
+  box-shadow:0 5px 0 #a06a34,0 10px 20px rgba(160,106,52,.16),inset 0 2px 0 rgba(255,255,255,.65),inset 0 -3px 0 rgba(120,64,14,.28)!important;
+  text-shadow:0 1px 0 rgba(255,248,231,.8);
+}
+#setup .team-btn.selected,#setup .team-btn.active{
+  background:
+    radial-gradient(circle at 14px 50%, #06333c 3px, #2a7d8f 4px, transparent 6px),
+    radial-gradient(circle at calc(100% - 14px) 50%, #06333c 3px, #2a7d8f 4px, transparent 6px),
+    repeating-linear-gradient(93deg, rgba(255,255,255,.06) 0 2px, transparent 2px 8px),
+    linear-gradient(180deg,#1a9bb8,#0f5e6b 85%)!important;
+  border-color:#0b4550!important;color:#fff!important;
+  box-shadow:0 5px 0 #08333c,0 12px 22px rgba(15,94,107,.28),inset 0 2px 0 rgba(255,255,255,.4)!important;
+  text-shadow:0 1px 0 rgba(6,51,60,.4);
+}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -6651,7 +6674,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v36.15</div>
+<div id="appVersionBadge">Web v36.16</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
