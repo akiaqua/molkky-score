@@ -1,4 +1,4 @@
-const CACHE='molkky-score-v34-5-cache';
+const CACHE='molkky-score-v34-6-cache';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./logo.webp','./menu-art-1.webp','./menu-art-2.webp','./menu-art-3.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

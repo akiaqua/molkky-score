@@ -6298,7 +6298,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v34.5</div>
+<div id="appVersionBadge">Web v34.6</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
@@ -6733,7 +6733,16 @@ function moveSetupMemberOrder(teamIndex,pos,dir){
       if(!wrap)return;
       var ended=(typeof gameEnded!=='undefined' && gameEnded);
       wrap.classList.toggle('ended',!!ended);
+      var palette=['#58b368','#ff9e57','#5db6dd','#f48fb1'];
       wrap.querySelectorAll('.player').forEach(function(card){
+        try{
+          var nameEl=card.querySelector('.name');
+          if(nameEl && typeof players!=='undefined'){
+            var nm=nameEl.textContent.trim();
+            var idx=players.findIndex(function(p){return p.name===nm;});
+            if(idx>=0)card.style.setProperty('--team',palette[idx%palette.length]);
+          }
+        }catch(e){}
         var scoreEl=card.querySelector('.score');
         if(!scoreEl)return;
         var v=parseInt(scoreEl.textContent,10)||0;
