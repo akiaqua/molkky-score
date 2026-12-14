@@ -4742,6 +4742,18 @@ button:active{transform:translateY(3px) scale(.985)}
 button{white-space:nowrap}
 .logo-svg{width:min(68%,260px)}
 .hero{padding:14px 14px 12px}
+
+/* v36.9 team chip specificity + badge space */
+#players .player:nth-child(1) .name,#players .player:nth-child(2) .name,#players .player:nth-child(3) .name,#players .player:nth-child(4) .name{background:var(--team,#58b368)!important}
+.player{padding-bottom:40px}
+#players .player.active::before{bottom:10px;right:12px}
+
+/* v36.9 hero decorations sizing */
+.hero-pins{position:absolute;right:4px;top:2px;width:118px;height:auto;pointer-events:none}
+.hero-leaf{position:absolute;width:32px;height:32px;pointer-events:none;opacity:.85}
+.hero-leaf.leaf-a{left:14px;bottom:12px;transform:rotate(-12deg)}
+.hero-leaf.leaf-b{right:16px;bottom:14px;width:24px;height:24px;transform:rotate(14deg)}
+.logo-svg{width:min(82%,288px)}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -6418,7 +6430,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v36.8</div>
+<div id="appVersionBadge">Web v36.9</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
