@@ -5346,6 +5346,17 @@ input::placeholder{color:#b3a284}
 }
 .hero-title{color:#ffffff;text-shadow:0 2px 3px rgba(185,106,30,.35)}
 .hero-title span{color:#ffffff}
+
+/* v37.6 stronger banner grain + guide text wrap */
+.hero-sign{
+  background:
+    radial-gradient(ellipse 95% 52% at 15% 6%, rgba(205,110,25,.75) 0 44%, transparent 45%),
+    radial-gradient(ellipse 85% 48% at 85% 98%, rgba(205,110,25,.7) 0 44%, transparent 45%),
+    radial-gradient(ellipse 75% 44% at 52% 52%, rgba(250,180,80,.7) 0 44%, transparent 45%),
+    radial-gradient(ellipse 60% 36% at 30% 88%, rgba(205,110,25,.5) 0 44%, transparent 45%),
+    linear-gradient(180deg,#f5a04e,#f08f33);
+}
+.home-section-desc,.step-desc,.step-description{font-size:14px!important;text-wrap:balance}
 </style>
   <meta name="theme-color" content="#3f9e3a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -7008,7 +7019,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v37.5</div>
+<div id="appVersionBadge">Web v37.6</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
