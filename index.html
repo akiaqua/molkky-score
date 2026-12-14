@@ -4508,6 +4508,40 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(111,206,127,.45);
 .hero{padding:16px 14px 14px}
 .hero-tagline{margin-top:6px}
 .hero-chips{margin-top:9px}
+
+/* v36.4 stump-cross-section keypad */
+.keypad button{
+  background:
+    radial-gradient(circle at 50% 46%, rgba(255,255,255,.35), rgba(255,255,255,0) 42%),
+    repeating-radial-gradient(circle at 50% 50%, #f8e5ba 0 5px, #eed09c 5px 9px, #f3d9ae 9px 14px, #e6bd7f 14px 18px);
+  border:4px solid #7d4f24;
+  color:#5f3d1a;
+  text-shadow:0 1px 0 rgba(255,248,231,.8);
+  box-shadow:
+    0 5px 0 #5f3d1a,
+    0 12px 20px rgba(120,80,40,.22),
+    inset 0 0 0 3px rgba(125,79,36,.45),
+    inset 0 -6px 10px rgba(125,79,36,.18);
+}
+.keypad button:active{box-shadow:0 1px 0 #5f3d1a,inset 0 0 0 3px rgba(125,79,36,.45)}
+.keypad button.score-selected{
+  background:
+    radial-gradient(circle at 50% 46%, rgba(255,255,255,.4), rgba(255,255,255,0) 42%),
+    repeating-radial-gradient(circle at 50% 50%, #cdeed3 0 5px, #a8e063 5px 9px, #bff0c9 9px 14px, #7fce7f 14px 18px);
+  border-color:#2c6e3a;color:#14532f;
+  box-shadow:0 5px 0 #2c6e3a,0 0 0 5px rgba(111,206,127,.35),inset 0 0 0 3px rgba(44,110,58,.4);
+}
+.team-btn{
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,0) 45%),
+    repeating-linear-gradient(93deg,#f3d9ae 0 26px,#eed09c 26px 30px,#f3d9ae 30px 58px);
+  border-color:#b9834f;color:#5f3d1a;
+  box-shadow:0 5px 0 #a06a34,0 12px 22px rgba(160,106,52,.16),inset 0 1px 0 #fff;
+}
+.team-btn.selected,.team-btn.active{
+  background:linear-gradient(180deg,#7ddb8d,#43a854 78%);color:#fff;border-color:#2c6e3a;
+  box-shadow:0 5px 0 #2c6e3a,0 12px 22px rgba(63,153,80,.28),inset 0 1px 0 rgba(255,255,255,.55);
+}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -4681,9 +4715,6 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(111,206,127,.45);
     <div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
     <svg class="hero-leaf leaf-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#bff0c9"/><path d="M10 30C16 22 24 14 32 8" stroke="#7ed491" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
     <svg class="hero-leaf leaf-b" viewBox="0 0 40 40" aria-hidden="true"><path d="M34 6C20 8 8 18 7 33c15-1 25-13 27-27z" fill="#ffe3a3"/><path d="M10 30C16 22 24 14 32 8" stroke="#f2c96b" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
-    <div class="hero-chips" aria-hidden="true">
-      <span>50点ぴったりで勝利</span><span>バースト判定</span><span>個人成績グラフ</span>
-    </div>
   </div>
   <button id="headerHome" class="home-icon hidden" onclick="goHome()" aria-label="ホーム画面に戻る" title="ホーム">⌂ ホーム</button>
 </div>
@@ -6191,7 +6222,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v36.2</div>
+<div id="appVersionBadge">Web v36.4</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
