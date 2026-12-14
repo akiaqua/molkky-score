@@ -5126,6 +5126,10 @@ body{
 .home-link-section:before{width:10px;background:url("./wood.webp") center/cover}
 .player{border:3px solid #b9834f}
 #players .player.active{border-color:var(--team,#2f8f2e)!important}
+
+/* v37.2 badge clearance */
+#players .player{padding-top:46px!important}
+#players .player.active::before{top:10px;right:12px}
 </style>
   <meta name="theme-color" content="#0b4a38">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -6771,7 +6775,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v37.1</div>
+<div id="appVersionBadge">Web v37.2</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
