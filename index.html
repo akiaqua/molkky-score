@@ -4729,6 +4729,19 @@ button:active{transform:translateY(3px) scale(.985)}
   #setup,#game,#savedGames,#personalStats,#rules{animation:none}
   button{transition:none}
 }
+
+/* v36.8 fixes: team colors, round keys, badge position, marker, nowrap, hero */
+#players .player .name{background:var(--team,#58b368)!important}
+.thrower-team-top{color:var(--team,#58b368)!important}
+#scoreInput .keypad button{
+  aspect-ratio:1/1!important;height:auto!important;min-height:0!important;
+  border-radius:50%!important;place-self:center;width:100%;max-width:88px;
+}
+#players .player.active::before{top:auto;bottom:12px;right:12px}
+.score-progress>i:after{width:11px;height:11px;right:1px}
+button{white-space:nowrap}
+.logo-svg{width:min(68%,260px)}
+.hero{padding:14px 14px 12px}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -6405,7 +6418,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v36.7</div>
+<div id="appVersionBadge">Web v36.8</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
@@ -6841,13 +6854,24 @@ function moveSetupMemberOrder(teamIndex,pos,dir){
       var ended=(typeof gameEnded!=='undefined' && gameEnded);
       wrap.classList.toggle('ended',!!ended);
       var palette=['#58b368','#ff9e57','#5db6dd','#f48fb1'];
+      function teamColorFor(nm,idx){
+        if(/あか|赤/.test(nm))return '#e55d50';
+        if(/あお|青/.test(nm))return '#4f87cf';
+        if(/みどり|緑/.test(nm))return '#58b368';
+        if(/きいろ|黄/.test(nm))return '#e0a92e';
+        return palette[idx%palette.length];
+      }
+      if(typeof players!=='undefined' && typeof current!=='undefined' && players[current]){
+        var tl=document.getElementById('turnLabel');
+        if(tl)tl.style.setProperty('--team',teamColorFor(players[current].name,current));
+      }
       wrap.querySelectorAll('.player').forEach(function(card){
         try{
           var nameEl=card.querySelector('.name');
           if(nameEl && typeof players!=='undefined'){
-            var nm=nameEl.textContent.trim();
+            var nm=nameEl.textContent.trim().replace(/（失格）$/,'');
             var idx=players.findIndex(function(p){return p.name===nm;});
-            if(idx>=0)card.style.setProperty('--team',palette[idx%palette.length]);
+            if(idx>=0)card.style.setProperty('--team',teamColorFor(nm,idx));
           }
         }catch(e){}
         var scoreEl=card.querySelector('.score');
