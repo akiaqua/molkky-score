@@ -4845,6 +4845,16 @@ body{background:linear-gradient(180deg,#eafaf3 0%,#fdf6e3 55%,#f3ecd7 100%)}
 }
 .step-title:before{background:#ff5d73}
 .home-link-section:before{background:linear-gradient(180deg,#ff8a9a,#ff5d73)}
+
+/* v36.12 badge top with reserved space, turn chip team color, tagline spacing */
+.player{padding-top:42px;padding-bottom:14px}
+#players .player.active::before{top:10px;bottom:auto;right:12px}
+.thrower-team-top.team-color-0,.thrower-team-top.team-color-1,.thrower-team-top.team-color-2,.thrower-team-top.team-color-3{
+  background:var(--team,#12809a)!important;color:#fff!important;
+}
+.turn-label-inline .thrower-team-inline.team-color-0,.turn-label-inline .thrower-team-inline.team-color-1,.turn-label-inline .thrower-team-inline.team-color-2,.turn-label-inline .thrower-team-inline.team-color-3{color:var(--team,#12809a)!important}
+.hero{padding-bottom:36px}
+.hero-tagline{margin-bottom:2px}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -6521,7 +6531,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v36.11</div>
+<div id="appVersionBadge">Web v36.12</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
