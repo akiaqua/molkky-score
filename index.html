@@ -4425,6 +4425,334 @@ body.home-screen .home-play{
 .team-btn{border-radius:16px!important;padding:15px 0!important;font-size:16px}
 .team-btn:active{transform:translateY(1px) scale(.98)}
 @media (prefers-reduced-motion: reduce){.hero{animation:none}}
+
+/* ============================================================
+   v34.2 Nintendo-like refresh — clean, bright, tactile
+   ============================================================ */
+:root{
+  --n-green:#1faa59; --n-green-d:#14804a; --n-yellow:#ffc93c;
+  --n-coral:#ff6b5e; --n-sky:#3aa7e0; --n-pink:#f06ba8; --n-orange:#ff9f43;
+  --n-ink:#22312a; --n-cream:#fffaf0;
+}
+body{
+  font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+  background:
+    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
+    radial-gradient(rgba(31,170,89,.06) 1.2px, transparent 1.3px),
+    linear-gradient(180deg,#f2f8ec 0%,#e8f3df 48%,#e0eed6 100%);
+  background-size:auto,22px 22px,auto;
+  color:var(--n-ink);
+}
+.card{
+  border:2px solid #e3efe0;border-radius:24px;
+  box-shadow:0 2px 0 rgba(20,90,50,.05),0 14px 30px rgba(20,90,50,.10);
+}
+.step-title{font-weight:900;letter-spacing:.03em}
+button{border-radius:999px;font-weight:900}
+.primary{
+  background:linear-gradient(180deg,#2cc26a,#149a4e);
+  border:2px solid #0f7a3e;
+  box-shadow:0 4px 0 #0c6634,0 10px 20px rgba(20,128,74,.25);
+  padding:14px 18px;font-size:16px;
+}
+.primary:active{transform:translateY(3px);box-shadow:0 1px 0 #0c6634,0 4px 10px rgba(20,128,74,.2)}
+.secondary{
+  background:linear-gradient(180deg,#ffffff,#eef6ea);
+  border:2px solid #cfe3cf;box-shadow:0 3px 0 #b9d4ba;
+}
+.secondary:active{transform:translateY(2px);box-shadow:0 1px 0 #b9d4ba}
+.team-btn{
+  background:linear-gradient(180deg,#ffffff,#f0f8e8);
+  border:2px solid #cfe3cf;box-shadow:0 4px 0 #b9d4ba;
+  font-size:17px;
+}
+.team-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b9d4ba}
+.keypad{gap:9px}
+.keypad button{
+  border-radius:18px;border:2px solid #d8ead2;
+  background:linear-gradient(180deg,#ffffff,#f0f8e8);
+  box-shadow:0 4px 0 #c4dcbc;
+  font-size:21px;padding:15px 0;
+}
+.keypad button:active{transform:translateY(3px);box-shadow:0 1px 0 #c4dcbc}
+.keypad button.score-selected{
+  background:linear-gradient(180deg,#2cc26a,#149a4e);
+  border-color:#0f7a3e;color:#fff;
+  box-shadow:0 4px 0 #0c6634,0 0 0 4px rgba(44,194,106,.3);
+  transform:scale(1.05);
+}
+.miss-btn{
+  background:linear-gradient(180deg,#ff8577,#f0503f)!important;
+  border:2px solid #cf3527!important;box-shadow:0 4px 0 #a5271b!important;
+}
+.miss-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #a5271b!important}
+.player{border-radius:22px;border:2px solid #e3efe0}
+#players .player:nth-child(1){--team:#1faa59}
+#players .player:nth-child(2){--team:#ff9f43}
+#players .player:nth-child(3){--team:#3aa7e0}
+#players .player:nth-child(4){--team:#f06ba8}
+#players .player .name{
+  display:inline-block;padding:3px 12px;border-radius:999px;
+  background:var(--team,#1faa59);color:#fff!important;font-weight:900;
+  box-shadow:0 2px 0 rgba(0,0,0,.15);
+}
+#players .player.active{
+  border-color:var(--team,#19733f)!important;
+  box-shadow:0 0 0 4px color-mix(in srgb, var(--team,#19733f) 22%, transparent),0 10px 22px rgba(20,90,50,.16)!important;
+}
+#players .player.active::before{background:var(--team,#19733f);animation:badgeBob 1.1s ease-in-out infinite}
+@keyframes badgeBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+#players.ended .player.active::before{display:none}
+#players.ended .player.active{transform:none!important}
+.score-progress{
+  height:10px;border-radius:999px;background:#e7f0e2;overflow:hidden;
+  margin:8px 2px 2px;box-shadow:inset 0 1px 3px rgba(20,90,50,.15);
+}
+.score-progress>i{
+  display:block;height:100%;border-radius:999px;
+  background:linear-gradient(90deg,var(--team,#1faa59),var(--n-yellow));
+  transition:width .45s cubic-bezier(.2,.9,.3,1);
+}
+.thrower-box{
+  background:linear-gradient(180deg,#fff6da,#ffeebd);
+  border:2px solid #f2d98c;border-radius:18px;
+  box-shadow:0 3px 0 #e3c878;
+}
+.win{
+  background:linear-gradient(135deg,#2cc26a,#0f7a3e 75%);
+  border:2px solid #0c6634;border-radius:22px;
+  box-shadow:0 6px 0 #0a5529,0 16px 30px rgba(15,122,62,.3);
+  font-size:20px;
+}
+.member-results-title{
+  display:inline-block!important;
+  background:#17603f!important;color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  padding:4px 12px;border-radius:999px;
+  font-weight:900;font-size:13px;margin:8px 0 6px;
+  box-shadow:0 2px 0 rgba(15,61,44,.35);
+}
+.hero{
+  background:
+    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.28) 0%, rgba(255,255,255,0) 52%),
+    linear-gradient(158deg,#27b765 0%,#149a4e 52%,#0f7a3e 100%);
+  border:2px solid #0c6634;
+  box-shadow:0 6px 0 #0a5529,0 18px 34px rgba(15,122,62,.3);
+}
+.hero-chips span{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.35)}
+.home-link-section:before{background:linear-gradient(180deg,#2cc26a,#149a4e)}
+.history{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion: reduce){
+  #players .player.active::before{animation:none}
+  .score-progress>i{transition:none}
+}
+
+/* ============================================================
+   v34.3 Animal-Crossing-like — soft, cozy, leafy
+   ============================================================ */
+:root{
+  --ac-leaf:#58b368; --ac-leaf-d:#3f9950; --ac-cream:#fff9ec;
+  --ac-peach:#ffb27d; --ac-sky:#7ec8e3; --ac-pink:#f7a8c4; --ac-wood:#c89b6d;
+  --ac-ink:#4a4238; --ac-line:#e8dfc8;
+}
+body{
+  background:
+    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
+    radial-gradient(rgba(200,155,109,.07) 1.3px, transparent 1.4px),
+    linear-gradient(180deg,#fdf6e3 0%,#f7efdb 45%,#eef3d8 100%);
+  background-size:auto,24px 24px,auto;
+  color:var(--ac-ink);
+}
+.card{
+  background:#fffdf6;
+  border:2px solid var(--ac-line);
+  border-radius:26px;
+  box-shadow:0 3px 0 rgba(200,155,109,.18),0 14px 28px rgba(120,100,60,.10);
+}
+.step-title{color:#5a4a33}
+.small{color:#8a7a63}
+.primary{
+  background:linear-gradient(180deg,#6fce7f,#43a854);
+  border:2px solid #358546;
+  box-shadow:0 4px 0 #2c6e3a,0 10px 20px rgba(63,153,80,.25);
+}
+.primary:active{box-shadow:0 1px 0 #2c6e3a,0 4px 10px rgba(63,153,80,.2)}
+.secondary{
+  background:linear-gradient(180deg,#fffdf6,#f6ecd4);
+  border:2px solid #e3d3ac;box-shadow:0 3px 0 #d8c491;color:#6b5836;
+}
+.secondary:active{box-shadow:0 1px 0 #d8c491}
+.team-btn{
+  background:linear-gradient(180deg,#fffdf6,#f3ecd7);
+  border:2px solid #e3d3ac;box-shadow:0 4px 0 #d8c491;color:#5a4a33;
+}
+.team-btn:active{box-shadow:0 1px 0 #d8c491}
+.keypad button{
+  background:linear-gradient(180deg,#fffdf6,#f3ecd7);
+  border:2px solid #e3d3ac;box-shadow:0 4px 0 #d8c491;color:#5a4a33;
+  border-radius:20px;
+}
+.keypad button:active{box-shadow:0 1px 0 #d8c491}
+.keypad button.score-selected{
+  background:linear-gradient(180deg,#6fce7f,#43a854);
+  border-color:#358546;box-shadow:0 4px 0 #2c6e3a,0 0 0 4px rgba(111,206,127,.3);
+}
+.miss-btn{
+  background:linear-gradient(180deg,#ffb09a,#ff7e66)!important;
+  border-color:#e05a41!important;box-shadow:0 4px 0 #c04a34!important;
+}
+.player{border:2px solid var(--ac-line);background:#fffdf6}
+#players .player:nth-child(1){--team:#58b368}
+#players .player:nth-child(2){--team:#ff9e57}
+#players .player:nth-child(3){--team:#5db6dd}
+#players .player:nth-child(4){--team:#f48fb1}
+.score-progress{background:#f1e8cf}
+.thrower-box{
+  position:relative;
+  background:#fffdf6;border:2px solid var(--ac-line);border-radius:20px;
+  box-shadow:0 3px 0 rgba(200,155,109,.25);
+}
+.thrower-box:after{
+  content:"";position:absolute;left:34px;bottom:-11px;
+  border:6px solid transparent;border-top:7px solid var(--ac-line);
+  border-bottom:0;
+}
+.win{
+  background:linear-gradient(135deg,#6fce7f,#358546 75%);
+  border-color:#2c6e3a;box-shadow:0 6px 0 #256032,0 16px 30px rgba(53,133,70,.3);
+}
+.member-results-title{background:#43a854!important;box-shadow:0 2px 0 rgba(44,110,58,.4)}
+.hero{
+  background:
+    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 52%),
+    linear-gradient(165deg,#8fd8f2 0%,#6fce7f 55%,#43a854 100%);
+  border:2px solid #358546;
+  box-shadow:0 6px 0 #2c6e3a,0 18px 34px rgba(63,153,80,.3);
+}
+.hero:after{background:linear-gradient(90deg,#c89b6d,#f2d38a 45%,#c89b6d)}
+.hero-tagline{color:#fffdf6;text-shadow:0 1px 3px rgba(44,110,58,.35)}
+.hero-chips span{background:rgba(255,253,246,.28);border-color:rgba(255,253,246,.5);color:#fffdf6}
+.hero-leaf{position:absolute;width:34px;height:34px;pointer-events:none;opacity:.95}
+.hero-leaf.leaf-a{left:14px;top:12px;animation:leafFloat 3.6s ease-in-out infinite}
+.hero-leaf.leaf-b{right:16px;top:34px;width:26px;height:26px;animation:leafFloat 4.4s ease-in-out infinite reverse}
+@keyframes leafFloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-7px) rotate(5deg)}}
+.home-link-section:before{background:linear-gradient(180deg,#6fce7f,#43a854)}
+.home-section-icon{
+  background:linear-gradient(180deg,#fffdf6,#f3ecd7)!important;
+  border-color:#e3d3ac!important;
+  box-shadow:0 3px 8px rgba(120,100,60,.12),inset 0 1px 0 #fff!important;
+}
+body.home-screen .home-play{background:linear-gradient(180deg,#fffdf6,#f8f1dc);border-color:#e3d3ac}
+@media (prefers-reduced-motion: reduce){.hero-leaf{animation:none}}
+
+/* ============================================================
+   v34.4 Pokemon-like — bold, bright, energetic
+   ============================================================ */
+:root{
+  --pk-red:#ee3e38; --pk-red-d:#c22e28; --pk-yellow:#ffcb05;
+  --pk-blue:#2a75bb; --pk-navy:#21386e; --pk-ink:#23263a;
+  --pk-grass:#78c850; --pk-cream:#fffdf4;
+}
+body{
+  background:
+    radial-gradient(120% 70% at 50% -10%, #ffffff 0%, rgba(255,255,255,0) 55%),
+    radial-gradient(rgba(42,117,187,.06) 1.3px, transparent 1.4px),
+    linear-gradient(180deg,#eaf6ff 0%,#fdf6d8 52%,#e9f7d9 100%);
+  background-size:auto,24px 24px,auto;
+  color:var(--pk-ink);
+}
+.card{
+  background:#fff;border:3px solid var(--pk-navy);border-radius:22px;
+  box-shadow:0 5px 0 rgba(33,56,110,.9),0 16px 28px rgba(33,56,110,.12);
+}
+.step-title{color:var(--pk-navy);letter-spacing:.04em}
+.small{color:#5a6480}
+.primary{
+  background:linear-gradient(180deg,#ff6a5e,#ee3e38);
+  border:3px solid var(--pk-navy);
+  box-shadow:0 5px 0 var(--pk-navy);
+  color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.18);
+}
+.primary:active{transform:translateY(4px);box-shadow:0 1px 0 var(--pk-navy)}
+.secondary{
+  background:linear-gradient(180deg,#ffffff,#eef3ff);
+  border:3px solid var(--pk-navy);box-shadow:0 4px 0 var(--pk-navy);color:var(--pk-navy);
+}
+.secondary:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)}
+.team-btn{
+  background:linear-gradient(180deg,#ffffff,#fff6d8);
+  border:3px solid var(--pk-navy);box-shadow:0 4px 0 var(--pk-navy);color:var(--pk-navy);
+}
+.team-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)}
+.keypad button{
+  background:linear-gradient(180deg,#ffffff,#eef3ff);
+  border:3px solid var(--pk-navy);box-shadow:0 4px 0 var(--pk-navy);
+  color:var(--pk-navy);border-radius:16px;
+}
+.keypad button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)}
+.keypad button.score-selected{
+  background:linear-gradient(180deg,#ffe14d,#ffcb05);
+  border-color:var(--pk-navy);color:#5c4a00;
+  box-shadow:0 4px 0 var(--pk-navy),0 0 0 4px rgba(255,203,5,.4);
+}
+.miss-btn{
+  background:linear-gradient(180deg,#ff6a5e,#ee3e38)!important;
+  border:3px solid var(--pk-navy)!important;box-shadow:0 4px 0 var(--pk-navy)!important;
+}
+.miss-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pk-navy)!important}
+.player{background:#fff;border:3px solid var(--pk-navy)}
+#players .player:nth-child(1){--team:#ee3e38}
+#players .player:nth-child(2){--team:#2a75bb}
+#players .player:nth-child(3){--team:#f5a623}
+#players .player:nth-child(4){--team:#58b368}
+#players .player .name{box-shadow:0 3px 0 rgba(33,56,110,.85);border:2px solid var(--pk-navy)}
+#players .player.active{
+  border-color:var(--pk-navy)!important;
+  box-shadow:0 5px 0 var(--pk-navy),0 0 0 5px color-mix(in srgb, var(--team,#ee3e38) 30%, transparent)!important;
+}
+#players .player.active::before{background:var(--team,#ee3e38);border:2px solid var(--pk-navy)}
+.score-progress{background:#e8ecf7;border:2px solid var(--pk-navy);height:14px}
+.score-progress>i{background:linear-gradient(90deg,#78c850,#a8e063 60%,#ffcb05)}
+.thrower-box{
+  background:#fff;border:3px solid var(--pk-navy);border-radius:16px;
+  box-shadow:0 4px 0 var(--pk-navy),inset 0 0 0 3px #dbe4f7;
+}
+.thrower-box:after{display:none}
+.win{
+  background:linear-gradient(135deg,#ff6a5e,#c22e28 75%);
+  border:3px solid var(--pk-navy);
+  box-shadow:0 6px 0 var(--pk-navy),0 16px 30px rgba(238,62,56,.3);
+}
+.member-results-title{background:var(--pk-blue)!important;border:2px solid var(--pk-navy);box-shadow:0 3px 0 var(--pk-navy)}
+.hero{
+  background:
+    radial-gradient(90px 90px at 86% 18%, rgba(255,203,5,.85) 0 58%, rgba(255,203,5,0) 62%),
+    radial-gradient(130% 90% at 18% -20%, rgba(255,255,255,.4) 0%, rgba(255,255,255,0) 52%),
+    linear-gradient(165deg,#5db9f2 0%,#7ed491 55%,#58b368 100%);
+  border:3px solid var(--pk-navy);
+  box-shadow:0 6px 0 var(--pk-navy),0 18px 34px rgba(42,117,187,.3);
+}
+.hero:after{background:linear-gradient(90deg,#ee3e38 0 33%,#fff 33% 66%,#2a75bb 66% 100%);height:6px}
+.hero-tagline{color:#fff;text-shadow:0 2px 0 rgba(33,56,110,.45);font-weight:900}
+.hero-chips span{background:rgba(255,255,255,.85);border:2px solid var(--pk-navy);color:var(--pk-navy);box-shadow:0 3px 0 var(--pk-navy)}
+.pokeball{
+  position:absolute;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(180deg,#ee3e38 0 45%,#23263a 45% 55%,#ffffff 55% 100%);
+  border:3px solid #23263a;pointer-events:none;
+  box-shadow:0 4px 10px rgba(33,56,110,.3);
+}
+.pokeball:after{
+  content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;
+  background:#fff;border:3px solid #23263a;border-radius:50%;
+  transform:translate(-50%,-50%);
+}
+.pokeball.pb-a{left:14px;top:14px;animation:pbFloat 3.2s ease-in-out infinite}
+.pokeball.pb-b{right:52px;bottom:20px;width:32px;height:32px;animation:pbFloat 4s ease-in-out infinite reverse}
+@keyframes pbFloat{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-7px) rotate(6deg)}}
+.home-link-section:before{background:linear-gradient(180deg,#ffcb05,#ee3e38)}
+.home-section-icon{border:2.5px solid var(--pk-navy)!important;box-shadow:0 3px 0 var(--pk-navy)!important;background:#fff!important}
+body.home-screen .home-play{background:linear-gradient(180deg,#ffffff,#fff6d8)}
+@media (prefers-reduced-motion: reduce){.pokeball{animation:none}}
 </style>
   <meta name="theme-color" content="#0b4a38">
   <meta name="mobile-web-app-capable" content="yes">
@@ -4558,6 +4886,8 @@ body.home-screen .home-play{
     </svg>
     <h1 id="appTitle" class="molkky-logo-image"><img src="./logo.webp" alt="MOLKKY SCORE"></h1>
     <div class="hero-tagline">モルックの得点・履歴・個人成績を記録</div>
+    <span class="pokeball pb-a" aria-hidden="true"></span>
+    <span class="pokeball pb-b" aria-hidden="true"></span>
     <div class="hero-chips" aria-hidden="true">
       <span>50点ぴったりで勝利</span><span>バースト判定</span><span>個人成績グラフ</span>
     </div>
@@ -5104,7 +5434,7 @@ function buildSavedSeriesLikeLive(g){
           </div>
           ${(t.members||[]).filter(m=>(m.turns||0)>0).length?`
             <div class="member-results">
-              <div class="small" style="font-weight:800;margin-bottom:2px">メンバー別・累計</div>
+              <div class="member-results-title">メンバー別・累計</div>
               ${(t.members||[]).filter(m=>(m.turns||0)>0).map(m=>`
                 <div class="member-result capture-member-result">
                   <div class="member-result-name member-color-text c${globalMemberColor(t.name,m.name,cumulative)}"><span>${escapeHtml(m.name)}さん</span><span class="member-head-accuracy">投擲精度 ${formatAccuracy(m.turns,m.misses,m.wrongHits||0)}</span><span class="member-total-score">合計 ${m.points||0}点</span></div>
@@ -5594,7 +5924,7 @@ function renderSessionSummary(){
           </div>
           ${(p.memberStats||[]).filter(ms=>ms.seriesTurns>0).length?`
             <div class="member-results">
-              <div class="small" style="font-weight:800;margin-bottom:2px">メンバー別・累計</div>
+              <div class="member-results-title">メンバー別・累計</div>
               ${(p.memberStats||[]).filter(ms=>ms.seriesTurns>0).map(ms=>`
                 <div class="member-result">
                   <div class="member-result-name member-color-text c${globalMemberColor(p.name,ms.name,players)}"><span>${escapeHtml(ms.name)}さん</span><span class="member-head-accuracy">投擲精度 ${formatAccuracy(ms.seriesTurns,ms.seriesMisses,ms.seriesWrongHits||0)}</span><span class="member-total-score">合計 ${ms.seriesPoints}点</span></div>
@@ -6068,7 +6398,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
 }
 </script>
-<div id="appVersionBadge">Web v34.1</div>
+<div id="appVersionBadge">Web v34.4</div>
 
 <!-- v28 navigation script removed in v34 (superseded by v30) -->
 
@@ -6497,9 +6827,30 @@ function moveSetupMemberOrder(teamIndex,pos,dir){
       });
     }catch(e){}
   }
+  function decoratePlayers(){
+    try{
+      var wrap=document.getElementById('players');
+      if(!wrap)return;
+      var ended=(typeof gameEnded!=='undefined' && gameEnded);
+      wrap.classList.toggle('ended',!!ended);
+      wrap.querySelectorAll('.player').forEach(function(card){
+        var scoreEl=card.querySelector('.score');
+        if(!scoreEl)return;
+        var v=parseInt(scoreEl.textContent,10)||0;
+        var bar=card.querySelector('.score-progress');
+        if(!bar){
+          bar=document.createElement('div');
+          bar.className='score-progress';
+          bar.innerHTML='<i></i>';
+          scoreEl.parentNode.insertBefore(bar,scoreEl.nextSibling);
+        }
+        bar.querySelector('i').style.width=Math.min(100,v/50*100)+'%';
+      });
+    }catch(e){}
+  }
   if(typeof window.render==='function'){
     var origRender=window.render;
-    window.render=function(){ origRender.apply(this,arguments); animateScoreChanges(); };
+    window.render=function(){ origRender.apply(this,arguments); animateScoreChanges(); decoratePlayers(); };
   }
   var reduced=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function confetti(){
